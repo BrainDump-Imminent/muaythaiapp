@@ -1,0 +1,2198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- PWA meta tags -->
+<meta name="application-name" content="Burgeon MT">
+<meta name="description" content="Activity generator and lesson designer for Muay Thai coaches">
+<meta name="theme-color" content="#c0392b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Burgeon MT">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link id="pwaManifest" rel="manifest" href="#">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Burgeon Muay Thai · Activity Generator</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#c0392b;--red-dark:#96281b;
+  --gold:#c9b99a;--gold-light:#e8d8be;
+  --black:#080808;--dark1:#101010;--dark2:#161616;--dark3:#1e1e1e;--dark4:#2a2a2a;
+  --gray:#555;--gray-light:#888;--white:#f5f0ea;
+  --f-xs:clamp(13px,2.8vw,15px);
+  --f-sm:clamp(15px,3.2vw,17px);
+  --f-md:clamp(16px,3.5vw,19px);
+  --f-lg:clamp(19px,4vw,23px);
+  --f-xl:clamp(22px,5vw,28px);
+  --f-2xl:clamp(28px,6vw,36px);
+}
+html,body{background:var(--black);color:var(--white);font-family:'Barlow',sans-serif;font-size:16px;min-height:100vh;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.15;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.app-wrap{max-width:640px;margin:0 auto;position:relative;z-index:1}
+
+/* HEADER */
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:.5px solid var(--dark3);background:var(--dark1)}
+.brand-name{display:flex;flex-direction:column;line-height:1}
+.brand-english{font-family:'Bebas Neue',sans-serif;font-size:var(--f-2xl);letter-spacing:4px;color:var(--white)}
+.brand-chinese{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:4px;color:var(--gold);margin-top:2px}
+.brand-sub{display:none}
+.logo-b{display:none}
+.header-btns{display:none}
+
+/* NAV */
+.nav-bar{display:flex;gap:0;border-bottom:.5px solid var(--dark3);background:var(--dark2);overflow-x:auto;scrollbar-width:none}
+.nav-bar::-webkit-scrollbar{display:none}
+.nav-btn{flex:1;min-width:0;padding:14px 4px;background:transparent;border:none;border-bottom:2px solid transparent;color:var(--gray-light);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:all .15s;white-space:nowrap;text-align:center}
+.nav-btn:hover{color:var(--white)}
+.nav-btn.lesson{color:#70c870}
+.nav-btn.edit{color:var(--gold)}
+.nav-btn.create{color:#7eb8f7}
+
+/* TOUR BUTTON */
+.tour-trigger-btn{background:transparent;border:.5px solid var(--gold);border-radius:3px;color:var(--gold);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:2px;text-transform:uppercase;padding:6px 12px;cursor:pointer;transition:all .2s;white-space:nowrap}
+.tour-trigger-btn:hover{background:var(--gold);color:var(--black)}
+
+/* TOUR OVERLAY */
+#tourOverlay{display:none;position:fixed;inset:0;z-index:9000;pointer-events:none}
+#tourOverlay.active{display:block}
+#tourBackdrop{position:absolute;inset:0;background:rgba(0,0,0,.75);pointer-events:all}
+#tourHighlight{position:absolute;border-radius:4px;box-shadow:0 0 0 4px var(--gold),0 0 0 6000px rgba(0,0,0,.7);transition:all .35s cubic-bezier(.4,0,.2,1);pointer-events:none;z-index:1}
+#tourCard{position:absolute;background:var(--dark1);border:.5px solid var(--gold);border-radius:6px;padding:18px 20px;max-width:290px;min-width:230px;z-index:2;pointer-events:all;box-shadow:0 8px 32px rgba(0,0,0,.6)}
+.tour-step-label{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+.tour-card-title{font-family:'Bebas Neue',sans-serif;font-size:var(--f-xl);letter-spacing:2px;color:var(--white);margin-bottom:6px}
+.tour-card-desc{font-size:var(--f-sm);color:var(--gray-light);line-height:1.6;margin-bottom:14px}
+.tour-nav{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.tour-dots{display:flex;gap:5px;align-items:center;flex:1;justify-content:center}
+.tour-dot{width:7px;height:7px;border-radius:50%;background:var(--dark4);transition:background .2s}
+.tour-dot.active{background:var(--gold)}
+.tour-prev{padding:9px 14px;background:transparent;border:.5px solid var(--dark4);border-radius:3px;color:var(--gray-light);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:1px;cursor:pointer;transition:all .2s}
+.tour-prev:hover{border-color:var(--gray-light);color:var(--white)}
+.tour-next{padding:9px 18px;background:var(--red);border:none;border-radius:3px;color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:1px;cursor:pointer;transition:background .2s}
+.tour-next:hover{background:var(--red-dark)}
+.tour-skip{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:1px;color:var(--gray);background:transparent;border:none;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
+.tour-skip:hover{color:var(--gray-light)}
+
+/* HELP MODAL */
+.help-intro{padding:16px 18px 0;font-size:var(--f-sm);color:var(--gray-light);line-height:1.6;border-bottom:.5px solid var(--dark3);padding-bottom:16px}
+.help-section{padding:16px 18px 0}
+.help-section-title{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:12px}
+.help-item{display:flex;gap:14px;margin-bottom:14px;align-items:flex-start}
+.help-icon{font-size:22px;flex-shrink:0;width:34px;text-align:center;margin-top:1px}
+.help-text{flex:1}
+.help-name{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-md);font-weight:600;color:var(--white);margin-bottom:3px}
+.help-desc{font-size:var(--f-sm);color:var(--gray-light);line-height:1.5}
+.help-tip{margin:16px 18px;padding:12px 14px;background:rgba(201,185,154,.06);border:.5px solid rgba(201,185,154,.2);border-radius:3px;font-size:var(--f-sm);color:var(--gold);line-height:1.6}
+.help-tip strong{font-family:'Barlow Condensed',sans-serif;letter-spacing:1px;display:block;margin-bottom:4px}
+
+/* CREATE ACTIVITY MODAL */
+.create-form{padding:18px 18px 0}
+.create-field{margin-bottom:18px}
+.create-label{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:2px;color:var(--red);text-transform:uppercase;margin-bottom:7px;display:flex;align-items:center;gap:6px}
+.create-label span{color:var(--gray);font-size:var(--f-xs);text-transform:none;letter-spacing:0;font-family:'Barlow',sans-serif}
+.create-input{width:100%;background:var(--dark3);border:.5px solid var(--dark4);border-radius:3px;color:var(--white);font-family:'Barlow',sans-serif;font-size:var(--f-sm);padding:12px 14px;transition:border-color .15s;appearance:none}
+.create-input:focus{outline:none;border-color:var(--gold)}
+.create-input::placeholder{color:var(--gray)}
+select.create-input{cursor:pointer}
+.create-type-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.create-type-btn{padding:13px 8px;background:var(--dark3);border:.5px solid var(--dark4);border-radius:3px;color:var(--gray-light);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:1px;cursor:pointer;transition:all .2s;text-align:center}
+.create-type-btn:hover{border-color:var(--gray);color:var(--white)}
+.create-type-btn.sel-warmup{background:rgba(192,57,43,.2);border-color:#e07070;color:#e07070}
+.create-type-btn.sel-cooldown{background:rgba(52,100,160,.2);border-color:#70a0d8;color:#70a0d8}
+.create-type-btn.sel-game{background:rgba(180,160,60,.2);border-color:#d4c060;color:#d4c060}
+.create-type-btn.sel-drill{background:rgba(50,150,80,.2);border-color:#70c870;color:#70c870}
+.create-meta-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.create-steps-list{display:flex;flex-direction:column;gap:8px}
+.create-step-row{display:flex;gap:8px;align-items:flex-start}
+.create-step-num{min-width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font-size:var(--f-xs);font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:11px}
+.create-step-input{flex:1;background:var(--dark3);border:.5px solid var(--dark4);border-radius:3px;color:var(--white);font-family:'Barlow',sans-serif;font-size:var(--f-sm);padding:10px 12px;transition:border-color .15s;resize:none;min-height:44px}
+.create-step-input:focus{outline:none;border-color:var(--gold)}
+.create-step-input::placeholder{color:var(--gray)}
+.create-step-del{background:transparent;border:.5px solid var(--dark4);color:var(--gray);width:32px;height:32px;border-radius:2px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:8px;font-size:var(--f-md);transition:all .15s}
+.create-step-del:hover{border-color:var(--red);color:var(--red)}
+.create-add-step{width:100%;padding:11px;background:transparent;border:.5px solid var(--dark4);border-radius:3px;color:var(--gray-light);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;cursor:pointer;transition:all .2s;text-align:center;margin-top:4px}
+.create-add-step:hover{border-color:var(--gold);color:var(--gold)}
+.create-equip-list{display:flex;flex-direction:column;gap:8px}
+.create-equip-row{display:flex;gap:8px;align-items:center}
+.create-equip-input{flex:1;background:var(--dark3);border:.5px solid var(--dark4);border-radius:3px;color:var(--white);font-family:'Barlow',sans-serif;font-size:var(--f-sm);padding:10px 12px;transition:border-color .15s}
+.create-equip-input:focus{outline:none;border-color:var(--gold)}
+.create-equip-input::placeholder{color:var(--gray)}
+.create-equip-del{background:transparent;border:.5px solid var(--dark4);color:var(--gray);width:32px;height:32px;border-radius:2px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:var(--f-md);transition:all .15s}
+.create-equip-del:hover{border-color:var(--red);color:var(--red)}
+.create-add-equip{width:100%;padding:11px;background:transparent;border:.5px solid var(--dark4);border-radius:3px;color:var(--gray-light);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;cursor:pointer;transition:all .2s;text-align:center;margin-top:4px}
+.create-add-equip:hover{border-color:var(--gold);color:var(--gold)}
+.create-save-bar{padding:16px 18px;border-top:.5px solid var(--dark3);display:flex;gap:10px;margin-top:4px}
+.create-save-btn{flex:1;padding:16px;background:var(--red);color:#fff;border:none;border-radius:3px;font-family:'Bebas Neue',sans-serif;font-size:var(--f-xl);letter-spacing:3px;cursor:pointer;transition:background .2s}
+.create-save-btn:hover{background:var(--red-dark)}
+.create-cancel-btn{padding:16px 18px;background:transparent;border:.5px solid var(--dark4);border-radius:3px;color:var(--gray);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;cursor:pointer;transition:all .2s}
+.create-cancel-btn:hover{border-color:var(--gray);color:var(--white)}
+.create-error{background:rgba(192,57,43,.15);border:.5px solid rgba(192,57,43,.4);border-radius:3px;padding:10px 14px;color:#e07070;font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);margin-bottom:14px;display:none}
+.create-error.show{display:block}
+
+/* FILTER */
+.filter-section{padding:12px 14px;border-bottom:.5px solid var(--dark3)}
+.filter-label{font-size:var(--f-xs);letter-spacing:3px;color:var(--gray);text-transform:uppercase;margin-bottom:8px}
+.chips{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex-shrink:0;padding:10px 16px;border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;border:.5px solid var(--dark4);background:transparent;color:var(--gray-light);transition:all .2s;user-select:none}
+.chip:hover{border-color:var(--gray);color:var(--white)}
+.chip.active{background:var(--red);border-color:var(--red);color:#fff}
+
+/* GENERATE */
+.generate-wrap{padding:12px 14px;border-bottom:.5px solid var(--dark3);display:flex;gap:10px}
+.generate-btn{flex:1;padding:20px;background:var(--red);color:#fff;border:none;border-radius:4px;font-family:'Bebas Neue',sans-serif;font-size:var(--f-xl);letter-spacing:4px;cursor:pointer;transition:all .2s;position:relative;overflow:hidden}
+.generate-btn:hover{background:var(--red-dark)}
+.generate-btn:active{transform:scale(.98)}
+.all-btn{padding:20px 16px;background:transparent;color:var(--gold);border:.5px solid var(--dark4);border-radius:4px;font-family:'Bebas Neue',sans-serif;font-size:var(--f-md);letter-spacing:2px;cursor:pointer;transition:all .2s;white-space:nowrap}
+.all-btn:hover{border-color:var(--gold);background:rgba(201,185,154,.06)}
+
+/* COUNTER */
+.counter-strip{padding:10px 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.count-chip{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;color:var(--gray)}
+.count-chip span{color:var(--gold);font-weight:600}
+
+/* EMPTY STATE */
+.empty-state{padding:60px 24px;text-align:center}
+.empty-icon{width:70px;height:70px;margin:0 auto 20px;opacity:.18}
+.empty-title{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xl);letter-spacing:4px;color:var(--gray);text-transform:uppercase;margin-bottom:8px}
+.empty-sub{font-size:var(--f-sm);color:var(--dark4)}
+
+/* CARD */
+.card{margin:16px;border-radius:4px;border:.5px solid var(--dark4);background:var(--dark1);overflow:hidden;animation:cardIn .3s ease forwards}
+@keyframes cardIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.card-top{background:var(--dark2);padding:16px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:.5px solid var(--dark3)}
+.type-badge{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;text-transform:uppercase;padding:5px 14px;border-radius:2px}
+.badge-warmup{background:rgba(192,57,43,.15);color:#e07070;border:.5px solid rgba(192,57,43,.4)}
+.badge-cooldown{background:rgba(52,100,160,.15);color:#70a0d8;border:.5px solid rgba(52,100,160,.4)}
+.badge-game{background:rgba(180,160,60,.12);color:#d4c060;border:.5px solid rgba(180,160,60,.35)}
+.badge-drill{background:rgba(50,150,80,.12);color:#70c870;border:.5px solid rgba(50,150,80,.35)}
+.card-num{font-family:'Bebas Neue',sans-serif;font-size:var(--f-sm);letter-spacing:2px;color:var(--dark4)}
+.card-body{padding:22px}
+.card-name{font-family:'Bebas Neue',sans-serif;font-size:var(--f-2xl);letter-spacing:2px;color:var(--white);line-height:1;margin-bottom:8px}
+.card-tagline{font-size:var(--f-sm);color:var(--gray-light);margin-bottom:22px;line-height:1.5}
+.info-strip{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--dark3);border-radius:3px;overflow:hidden;margin-bottom:24px;border:.5px solid var(--dark3)}
+.info-cell{background:var(--dark2);padding:14px 8px;text-align:center}
+.info-label{font-size:var(--f-xs);letter-spacing:2px;color:var(--gray);text-transform:uppercase;margin-bottom:5px}
+.info-value{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-md);font-weight:600;color:var(--gold);letter-spacing:1px}
+.section{margin-bottom:22px}
+.section-title{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:12px;padding-bottom:8px;border-bottom:.5px solid var(--dark3)}
+.equip-list{display:flex;flex-wrap:wrap;gap:7px}
+.equip-tag{font-size:var(--f-sm);padding:6px 13px;border-radius:2px;background:var(--dark3);border:.5px solid var(--dark4);color:var(--gray-light)}
+.step-item{display:flex;gap:12px;margin-bottom:14px;align-items:flex-start}
+.step-num{min-width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-size:var(--f-xs);font-weight:600;display:flex;align-items:center;justify-content:center;margin-top:2px;flex-shrink:0}
+.step-text{font-size:var(--f-sm);color:#bbb;line-height:1.6}
+.card-footer{padding:16px 22px;border-top:.5px solid var(--dark3);display:flex;justify-content:center}
+.again-btn{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:3px;text-transform:uppercase;color:var(--gray);background:transparent;border:.5px solid var(--dark4);padding:10px 28px;border-radius:2px;cursor:pointer;transition:all .2s}
+.again-btn:hover{color:var(--white);border-color:var(--gray)}
+
+/* MODALS */
+.modal-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:100;overflow-y:auto;padding:16px 12px 40px}
+.modal-backdrop.open{display:block}
+.modal{max-width:640px;margin:0 auto;background:var(--dark1);border:.5px solid var(--dark4);border-radius:4px;overflow:hidden;animation:cardIn .25s ease forwards}
+.modal-header{background:var(--dark2);padding:16px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:.5px solid var(--dark3);position:sticky;top:0;z-index:1}
+.modal-title{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:3px;color:var(--white)}
+.modal-close{background:transparent;border:.5px solid var(--dark4);color:var(--gray-light);font-size:var(--f-md);width:36px;height:36px;border-radius:2px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s;flex-shrink:0}
+.modal-close:hover{border-color:var(--red);color:var(--red)}
+
+/* GLOSSARY MODAL */
+.gloss-section{padding:16px 20px 0}
+.gloss-cat{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;color:var(--red);text-transform:uppercase;padding-bottom:8px;border-bottom:.5px solid var(--dark3);margin-bottom:12px}
+.gloss-item{display:flex;gap:12px;margin-bottom:13px;align-items:flex-start}
+.gloss-term{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);font-weight:600;color:var(--gold);letter-spacing:.5px;min-width:120px;padding-top:1px;flex-shrink:0}
+.gloss-def{font-size:var(--f-sm);color:#aaa;line-height:1.5}
+.gloss-thai{font-size:var(--f-xs);color:var(--gray);display:block;margin-top:1px;font-style:italic}
+.modal-footer{padding:16px 20px;border-top:.5px solid var(--dark3);margin-top:14px;text-align:center}
+
+/* COMBO MODAL */
+.combo-tab-row{display:flex;overflow-x:auto;scrollbar-width:none;border-bottom:.5px solid var(--dark3)}
+.combo-tab-row::-webkit-scrollbar{display:none}
+.combo-tab{flex-shrink:0;padding:12px 16px;background:transparent;border:none;border-bottom:2px solid transparent;color:var(--gray);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:all .15s;white-space:nowrap}
+.combo-tab.active{color:var(--red);border-bottom-color:var(--red)}
+.combo-tab:hover:not(.active){color:var(--white)}
+.combo-panel{display:none;padding:16px 20px 32px}
+.combo-panel.active{display:block}
+.combo-cat{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;color:var(--red);text-transform:uppercase;padding-bottom:8px;border-bottom:.5px solid var(--dark3);margin-bottom:12px;margin-top:20px}
+.combo-cat:first-child{margin-top:0}
+.combo-note{font-size:var(--f-sm);color:var(--gray);font-style:italic;margin-bottom:12px;line-height:1.5;padding:9px 13px;border-left:2px solid var(--dark4);background:var(--dark2);border-radius:0 2px 2px 0}
+.combo-item{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:.5px solid var(--dark3)}
+.combo-item:last-child{border-bottom:none}
+.combo-num{font-family:'Bebas Neue',sans-serif;font-size:var(--f-sm);color:var(--dark4);min-width:24px;padding-top:2px;letter-spacing:1px;flex-shrink:0}
+.combo-text{font-size:var(--f-sm);color:#ccc;line-height:1.5}
+.combo-text b{color:var(--gold)}
+
+/* LANGUAGE SWITCHER */
+.lang-bar{display:flex;gap:0;border-bottom:.5px solid var(--dark3);background:var(--dark2)}
+.lang-btn{flex:1;padding:12px 8px;background:transparent;border:none;border-bottom:2px solid transparent;color:var(--gray);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-md);letter-spacing:1px;cursor:pointer;transition:all .15s;text-align:center}
+.lang-btn.active{color:var(--gold);border-bottom-color:var(--gold)}
+.lang-btn:hover:not(.active){color:var(--white)}
+
+/* LESSON DESIGNER */
+.lesson-setup{padding:16px 16px 12px;border-bottom:.5px solid var(--dark3)}
+.lesson-dur-label{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;text-transform:uppercase;color:var(--gray);margin-bottom:10px}
+.lesson-dur-presets{display:flex;gap:8px;margin-bottom:12px}
+.dur-preset{flex:1;padding:10px 4px;background:var(--dark3);border:.5px solid var(--dark4);border-radius:4px;color:var(--gray-light);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:1px;cursor:pointer;transition:all .2s;text-align:center}
+.dur-preset:hover{border-color:var(--gold);color:var(--gold)}
+.dur-preset.active{background:var(--red);border-color:var(--red);color:#fff}
+.lesson-dur-custom{display:flex;align-items:center;gap:0;border:.5px solid var(--dark4);border-radius:4px;overflow:hidden}
+.dur-adj{width:56px;background:var(--dark3);border:none;color:var(--white);font-size:var(--f-xl);padding:14px 0;cursor:pointer;transition:background .15s;flex-shrink:0;text-align:center;line-height:1}
+.dur-adj:hover{background:var(--dark4)}
+.dur-adj:active{background:var(--red)}
+.dur-display{flex:1;text-align:center;background:var(--dark2);padding:14px 8px;display:flex;align-items:baseline;justify-content:center;gap:6px}
+#lessonDurDisplay{font-family:'Bebas Neue',sans-serif;font-size:clamp(30px,7vw,42px);color:var(--gold);letter-spacing:2px;line-height:1}
+.dur-unit{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);color:var(--gray);letter-spacing:2px}
+.lesson-time-bar{height:8px;background:var(--dark3);border-radius:4px;overflow:hidden;margin:0 20px 4px}
+.lesson-time-fill{height:100%;background:var(--red);border-radius:4px;transition:width .3s}
+.lesson-time-fill.ok{background:#2ecc71}
+.lesson-time-fill.over{background:var(--red)}
+.lesson-time-label{display:flex;justify-content:space-between;padding:0 20px 12px;font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);color:var(--gray);letter-spacing:1px}
+.lesson-slots{padding:0 16px 8px}
+.lesson-slot{background:var(--dark2);border:.5px solid var(--dark3);border-radius:4px;margin-bottom:10px;overflow:hidden;position:relative;cursor:grab;transition:opacity .2s}
+.lesson-slot.dragging{opacity:.4}
+.lesson-slot-top{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.lesson-slot-drag{color:var(--dark4);font-size:20px;cursor:grab;user-select:none;flex-shrink:0}
+.lesson-slot-info{flex:1;min-width:0}
+.lesson-slot-name{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-md);font-weight:600;color:var(--white);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lesson-slot-meta{font-size:var(--f-xs);color:var(--gray);margin-top:2px;display:flex;gap:8px;flex-wrap:wrap}
+.lesson-slot-time{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);font-weight:600;color:var(--gold);flex-shrink:0}
+.lesson-slot-del{background:transparent;border:none;color:var(--dark4);font-size:20px;cursor:pointer;padding:0 4px;flex-shrink:0;transition:color .15s}
+.lesson-slot-del:hover{color:var(--red)}
+.lesson-add-section{padding:0 16px 16px}
+.lesson-add-label{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;color:var(--red);text-transform:uppercase;margin-bottom:10px;padding-bottom:8px;border-bottom:.5px solid var(--dark3)}
+.lesson-accordion{display:flex;flex-direction:column;gap:8px}
+.lesson-cat-block{border:.5px solid var(--dark3);border-radius:4px;overflow:hidden}
+.lesson-cat-hdr{display:flex;align-items:center;gap:10px;padding:13px 14px;background:var(--dark2);cursor:pointer;user-select:none;transition:background .15s}
+.lesson-cat-hdr:hover{background:var(--dark3)}
+.lesson-cat-icon{font-size:var(--f-md);flex-shrink:0}
+.lesson-cat-title{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;text-transform:uppercase;color:var(--white);flex:1}
+.lesson-cat-count{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);color:var(--gray);letter-spacing:1px;margin-right:4px}
+.lesson-cat-arrow{font-size:var(--f-sm);color:var(--gray);transition:transform .2s}
+.lesson-cat-arrow.open{transform:rotate(180deg)}
+.lesson-cat-body{display:none;border-top:.5px solid var(--dark3)}
+.lesson-cat-body.open{display:block}
+.lesson-act-row{border-bottom:.5px solid var(--dark3)}
+.lesson-act-row:last-child{border-bottom:none}
+.lesson-act-summary{display:flex;align-items:center;gap:10px;padding:11px 14px;cursor:pointer;transition:background .15s}
+.lesson-act-summary:hover{background:var(--dark2)}
+.lesson-act-info{flex:1;min-width:0}
+.lesson-act-name{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);font-weight:600;color:var(--white);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lesson-act-tagline{font-size:var(--f-xs);color:var(--gray);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lesson-act-time{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);color:var(--gold);flex-shrink:0;white-space:nowrap}
+.lesson-act-chevron{font-size:var(--f-sm);color:var(--dark4);transition:transform .2s;flex-shrink:0}
+.lesson-act-chevron.open{transform:rotate(180deg)}
+.lesson-act-detail{display:none;padding:0 14px 12px;background:var(--dark1)}
+.lesson-act-detail.open{display:block}
+.lesson-act-detail-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.lesson-act-pill{font-size:var(--f-xs);padding:3px 9px;border-radius:2px;background:var(--dark3);color:var(--gray-light);border:.5px solid var(--dark4)}
+.lesson-act-equip{font-size:var(--f-xs);color:var(--gray);margin-bottom:8px;line-height:1.5}
+.lesson-act-steps{margin-bottom:10px}
+.lesson-act-step{display:flex;gap:8px;margin-bottom:6px;align-items:flex-start}
+.lesson-act-step-num{min-width:20px;height:20px;border-radius:50%;background:var(--dark3);color:var(--gray-light);font-size:var(--f-xs);font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.lesson-act-step-text{font-size:var(--f-xs);color:#aaa;line-height:1.5}
+.lesson-act-add-btn{width:100%;padding:10px;background:var(--red);border:none;border-radius:3px;color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:background .15s}
+.lesson-act-add-btn:hover{background:var(--red-dark)}
+.lesson-actions{display:flex;gap:10px;padding:14px 16px;border-top:.5px solid var(--dark3)}
+.lesson-clear-btn{padding:14px 16px;background:transparent;border:.5px solid var(--dark4);border-radius:3px;color:var(--gray);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:all .2s}
+.lesson-clear-btn:hover{border-color:var(--red);color:var(--red)}
+.lesson-print-btn{flex:1;padding:14px;background:#2ecc71;border:none;border-radius:3px;color:#fff;font-family:'Bebas Neue',sans-serif;font-size:var(--f-md);letter-spacing:3px;cursor:pointer;transition:all .2s}
+.lesson-print-btn:hover{background:#27ae60}
+.lesson-save-btn{padding:14px 16px;background:transparent;border:.5px solid var(--gold);border-radius:3px;color:var(--gold);font-family:'Bebas Neue',sans-serif;font-size:var(--f-md);letter-spacing:2px;cursor:pointer;transition:all .2s;white-space:nowrap}
+.lesson-save-btn:hover{background:rgba(201,185,154,.1)}
+.lesson-name-bar{padding:10px 14px;background:var(--dark2);border-top:.5px solid var(--dark3);display:none;gap:8px;align-items:center}
+.lesson-name-bar.show{display:flex}
+.lesson-name-input{flex:1;background:var(--dark3);border:.5px solid var(--dark4);border-radius:3px;color:var(--white);font-family:'Barlow',sans-serif;font-size:var(--f-sm);padding:10px 12px;transition:border-color .15s}
+.lesson-name-input:focus{outline:none;border-color:var(--gold)}
+.lesson-name-input::placeholder{color:var(--gray)}
+.lesson-name-ok{padding:10px 16px;background:var(--red);border:none;border-radius:3px;color:#fff;font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;cursor:pointer;transition:background .2s;white-space:nowrap}
+.lesson-name-ok:hover{background:var(--red-dark)}
+.lesson-name-x{background:transparent;border:none;color:var(--gray);font-size:22px;cursor:pointer;padding:0 4px;line-height:1;transition:color .15s}
+.lesson-name-x:hover{color:var(--white)}
+.lesson-saved-section{border-top:.5px solid var(--dark3)}
+.lesson-saved-hdr{display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;user-select:none;background:var(--dark2);transition:background .15s}
+.lesson-saved-hdr:hover{background:var(--dark3)}
+.lesson-saved-hdr-title{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;text-transform:uppercase;color:var(--gold);flex:1}
+.lesson-saved-count{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);color:var(--gray);letter-spacing:1px}
+.lesson-saved-arrow{font-size:14px;color:var(--gray);transition:transform .2s}
+.lesson-saved-arrow.open{transform:rotate(180deg)}
+.lesson-saved-list{display:none}
+.lesson-saved-list.open{display:block}
+.lesson-saved-empty{padding:20px 16px;font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);color:var(--gray);letter-spacing:1px;text-align:center}
+.lesson-saved-item{display:flex;align-items:center;gap:10px;padding:13px 16px;border-top:.5px solid var(--dark3);transition:background .15s}
+.lesson-saved-item:hover{background:var(--dark2)}
+.lesson-saved-info{flex:1;min-width:0}
+.lesson-saved-name{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-md);font-weight:600;color:var(--white);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lesson-saved-meta{font-size:var(--f-xs);color:var(--gray);margin-top:2px}
+.lesson-saved-load{padding:7px 14px;background:transparent;border:.5px solid var(--dark4);border-radius:3px;color:var(--gold);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:1px;cursor:pointer;transition:all .2s;flex-shrink:0}
+.lesson-saved-load:hover{border-color:var(--gold);background:rgba(201,185,154,.08)}
+.lesson-saved-del{background:transparent;border:.5px solid var(--dark4);border-radius:3px;color:var(--gray);width:32px;height:32px;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;font-size:18px;transition:all .15s}
+.lesson-saved-del:hover{border-color:var(--red);color:var(--red)}
+.lesson-empty{padding:32px 20px;text-align:center;color:var(--gray);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:1px}
+
+/* ACTIVITIES LIST MODAL */
+.act-filter-row{display:flex;border-bottom:.5px solid var(--dark3)}
+.act-tab{flex:1;padding:12px 4px;background:transparent;border:none;border-bottom:2px solid transparent;color:var(--gray);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:all .15s}
+.act-tab.active{color:var(--red);border-bottom-color:var(--red)}
+.act-tab:hover:not(.active){color:var(--white)}
+.act-item{display:flex;align-items:center;gap:14px;padding:15px 20px;border-bottom:.5px solid var(--dark3);cursor:pointer;transition:background .15s}
+.act-item:hover{background:var(--dark2)}
+.act-item:last-child{border-bottom:none}
+.act-num{font-family:'Bebas Neue',sans-serif;font-size:var(--f-sm);color:var(--dark4);min-width:26px;letter-spacing:1px}
+.act-info{flex:1;min-width:0}
+.act-name{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-md);font-weight:600;color:var(--white);margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.act-meta{font-size:var(--f-xs);color:var(--gray);display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.act-badge{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:1.5px;text-transform:uppercase;padding:3px 8px;border-radius:2px}
+.act-arrow{font-size:var(--f-md);color:var(--dark4);flex-shrink:0}
+.act-back{display:flex;align-items:center;gap:8px;padding:14px 20px;border-bottom:.5px solid var(--dark3);cursor:pointer;color:var(--gray-light);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;text-transform:uppercase;transition:color .15s;background:var(--dark2)}
+.act-back:hover{color:var(--gold)}
+
+/* EDIT MODAL */
+.edit-section{padding:16px 20px 0}
+.edit-cat{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-xs);letter-spacing:3px;color:var(--red);text-transform:uppercase;padding-bottom:8px;border-bottom:.5px solid var(--dark3);margin-bottom:14px;margin-top:20px}
+.edit-cat:first-child{margin-top:0}
+.edit-note{font-size:var(--f-sm);color:var(--gray);font-style:italic;margin-bottom:14px;line-height:1.5;padding:9px 13px;border-left:2px solid var(--dark4);background:var(--dark2);border-radius:0 2px 2px 0}
+.edit-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px}
+.edit-num{font-family:'Bebas Neue',sans-serif;font-size:var(--f-sm);color:var(--dark4);min-width:26px;padding-top:12px;letter-spacing:1px;flex-shrink:0}
+.edit-input{flex:1;background:var(--dark3);border:.5px solid var(--dark4);border-radius:2px;color:var(--white);font-family:'Barlow',sans-serif;font-size:var(--f-sm);padding:10px 13px;line-height:1.4;resize:none;overflow:hidden;min-height:42px;transition:border-color .15s}
+.edit-input:focus{outline:none;border-color:var(--gold)}
+.edit-input::placeholder{color:var(--gray)}
+.edit-del{background:transparent;border:.5px solid var(--dark4);color:var(--gray);width:36px;height:36px;border-radius:2px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:4px;font-size:var(--f-md);transition:all .15s}
+.edit-del:hover{border-color:var(--red);color:var(--red)}
+.edit-add-btn{display:flex;align-items:center;gap:10px;padding:12px 20px;color:var(--gray-light);font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;text-transform:uppercase;cursor:pointer;border-top:.5px solid var(--dark3);background:transparent;border-left:none;border-right:none;border-bottom:none;width:100%;transition:all .15s}
+.edit-add-btn:hover{color:var(--gold);background:var(--dark2)}
+.edit-add-icon{width:22px;height:22px;border-radius:50%;background:var(--dark4);display:flex;align-items:center;justify-content:center;font-size:var(--f-md);color:var(--gray-light);flex-shrink:0}
+.edit-save-bar{padding:14px 20px;border-top:.5px solid var(--dark3);display:flex;gap:10px;margin-top:4px}
+.edit-save-btn{flex:1;padding:16px;background:var(--red);color:#fff;border:none;border-radius:2px;font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:3px;cursor:pointer;transition:all .2s}
+.edit-save-btn:hover{background:var(--red-dark)}
+.edit-reset-btn{padding:16px 18px;background:transparent;color:var(--gray);border:.5px solid var(--dark4);border-radius:2px;font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:all .2s;white-space:nowrap}
+.edit-reset-btn:hover{border-color:var(--gray-light);color:var(--white)}
+.edit-section-wrap{border:.5px solid var(--dark3);border-radius:3px;margin-bottom:18px;overflow:hidden}
+.edit-section-hdr{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:var(--dark2);cursor:pointer;border-bottom:.5px solid var(--dark3)}
+.edit-section-hdr-title{font-family:'Barlow Condensed',sans-serif;font-size:var(--f-sm);letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.edit-section-hdr-count{font-size:var(--f-sm);color:var(--gray)}
+.edit-section-body{padding:12px 16px 0}
+.edit-chevron{font-size:var(--f-sm);color:var(--gray);transition:transform .2s}
+.edit-chevron.open{transform:rotate(180deg)}
+</style>
+</head>
+<body>
+<div class="app-wrap">
+
+<!-- EDIT / SETTINGS MODAL -->
+<div class="modal-backdrop" id="editModal">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title">Edit Activities</span>
+      <button class="modal-close" onclick="closeModal('editModal')">✕</button>
+    </div>
+    <div style="padding:14px 18px 0" id="editBody">
+      <div class="edit-note">Tap a section to expand it. Edit, add, or delete activities. Changes are saved to this browser and persist across sessions.</div>
+    </div>
+    <div class="edit-save-bar">
+      <button class="edit-save-btn" onclick="saveEdits()">Save Changes</button>
+      <button class="edit-reset-btn" onclick="resetToDefaults()">Reset All</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOUR OVERLAY -->
+<div id="tourOverlay">
+  <div id="tourBackdrop" onclick="endTour()"></div>
+  <div id="tourHighlight"></div>
+  <div id="tourCard">
+    <div class="tour-step-label" id="tourStepLabel">Step 1 of 7</div>
+    <div class="tour-card-title" id="tourTitle"></div>
+    <div class="tour-card-desc" id="tourDesc"></div>
+    <div class="tour-nav">
+      <button class="tour-skip" onclick="endTour()">Skip tour</button>
+      <div class="tour-dots" id="tourDots"></div>
+      <button class="tour-prev" id="tourPrev" onclick="tourStep(-1)">←</button>
+      <button class="tour-next" id="tourNext" onclick="tourStep(1)">Next →</button>
+    </div>
+  </div>
+</div>
+
+<!-- HELP / GUIDE MODAL -->
+<div class="modal-backdrop" id="helpModal">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title">How It Works</span>
+      <button class="modal-close" onclick="closeModal('helpModal')">✕</button>
+    </div>
+
+    <div class="help-intro">
+      Burgeon Muay Thai is an activity generator for coaches. Pick a category, generate an activity card with full instructions, or build a complete timed lesson plan. Tap any section below to learn more.
+    </div>
+
+    <!-- MAIN FEATURES -->
+    <div class="help-section">
+      <div class="help-section-title">Main Features</div>
+
+      <div class="help-item">
+        <div class="help-icon">🎲</div>
+        <div class="help-text">
+          <div class="help-name">Generate Activity</div>
+          <div class="help-desc">Select a category chip (Warm-up, Cool-down, Games, or Drills), then tap the red button to get a random activity card — complete with duration, group size, intensity, equipment needed, and numbered steps.</div>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <div class="help-icon">☰</div>
+        <div class="help-text">
+          <div class="help-name">All Activities</div>
+          <div class="help-desc">Browse all 65 activities in a scrollable list. Filter by category using the tabs at the top. Tap any activity to see the full detail before using it.</div>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <div class="help-icon">📋</div>
+        <div class="help-text">
+          <div class="help-name">Lesson Designer</div>
+          <div class="help-desc">Build a full session plan. Set your session length (30 min to 2 hrs+), then browse the accordion menus to find activities and add them to your plan. Each slot shows editable minutes. Drag slots to reorder. When done, tap Print / Share to get a printable lesson sheet.</div>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <div class="help-icon">✏️</div>
+        <div class="help-text">
+          <div class="help-name">Create Activity</div>
+          <div class="help-desc">Build your own custom activity from scratch. Choose a type, add a name, tagline, duration, group size, intensity, equipment list, and step-by-step instructions. Saved activities appear in the generator and lesson designer immediately and are stored in your browser.</div>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <div class="help-icon">⚡</div>
+        <div class="help-text">
+          <div class="help-name">Combos</div>
+          <div class="help-desc">A reference library of Muay Thai combinations — punches, kicks, knees, elbows, teeps, and counters. Organised by weapon type. Use as a coaching reference during pad work.</div>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <div class="help-icon">📖</div>
+        <div class="help-text">
+          <div class="help-name">Glossary</div>
+          <div class="help-desc">Key Muay Thai terms in English and Thai script. Useful for students new to the art or for mixed-language classes.</div>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <div class="help-icon">⚙️</div>
+        <div class="help-text">
+          <div class="help-name">Edit Activities</div>
+          <div class="help-desc">Modify any existing activity — rename it, change the tagline, add or remove steps. You can also delete activities you don't use. All changes are saved in your browser and survive page reloads.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LANGUAGE -->
+    <div class="help-section">
+      <div class="help-section-title">Language</div>
+      <div class="help-item">
+        <div class="help-icon">🌐</div>
+        <div class="help-text">
+          <div class="help-name">English · 中文 · ภาษาไทย</div>
+          <div class="help-desc">Switch the entire app interface between English, Chinese, and Thai using the language bar below the nav. Activity names and steps remain in English as authored content.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TIPS -->
+    <div class="help-tip">
+      <strong>💡 Coach Tip</strong>
+      Use the Lesson Designer before each class to map out your session. Set 60 or 90 minutes, add a warm-up, 2–3 drills, a game, and a cool-down — the time bar shows you exactly how full your session is.
+    </div>
+
+    <div class="modal-footer">
+      <button class="again-btn" onclick="closeModal('helpModal')">Got it ✓</button>
+    </div>
+  </div>
+</div>
+
+<!-- CREATE ACTIVITY MODAL -->
+<div class="modal-backdrop" id="createModal">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title">✏️ Create Activity</span>
+      <button class="modal-close" onclick="closeModal('createModal')">✕</button>
+    </div>
+
+    <div class="create-form">
+      <div class="create-error" id="createError"></div>
+
+      <!-- TYPE -->
+      <div class="create-field">
+        <div class="create-label">Activity Type <span>* required</span></div>
+        <div class="create-type-row" id="createTypeRow">
+          <button class="create-type-btn" data-type="warmup" onclick="selectCreateType('warmup')">🔥 Warm-up</button>
+          <button class="create-type-btn" data-type="cooldown" onclick="selectCreateType('cooldown')">❄️ Cool-down</button>
+          <button class="create-type-btn" data-type="game" onclick="selectCreateType('game')">🎯 Game</button>
+          <button class="create-type-btn" data-type="drill" onclick="selectCreateType('drill')">⚔️ Drill</button>
+        </div>
+      </div>
+
+      <!-- NAME -->
+      <div class="create-field">
+        <div class="create-label">Activity Name <span>* required</span></div>
+        <input class="create-input" id="createName" type="text" placeholder="e.g. Partner Knee Race" maxlength="60">
+      </div>
+
+      <!-- TAGLINE -->
+      <div class="create-field">
+        <div class="create-label">Tagline <span>one punchy sentence</span></div>
+        <input class="create-input" id="createTagline" type="text" placeholder="e.g. Tag your partner's knee before they tag yours" maxlength="100">
+      </div>
+
+      <!-- META ROW -->
+      <div class="create-field">
+        <div class="create-meta-row">
+          <div>
+            <div class="create-label">Duration</div>
+            <input class="create-input" id="createTime" type="text" placeholder="e.g. 6 min">
+          </div>
+          <div>
+            <div class="create-label">Group Size</div>
+            <input class="create-input" id="createGroup" type="text" placeholder="e.g. Pairs, Any, 4–12">
+          </div>
+        </div>
+      </div>
+
+      <!-- INTENSITY -->
+      <div class="create-field">
+        <div class="create-label">Intensity</div>
+        <select class="create-input" id="createIntensity">
+          <option value="Low">Low</option>
+          <option value="Medium" selected>Medium</option>
+          <option value="High">High</option>
+        </select>
+      </div>
+
+      <!-- EQUIPMENT -->
+      <div class="create-field">
+        <div class="create-label">Equipment <span>one item per line</span></div>
+        <div class="create-equip-list" id="createEquipList">
+          <div class="create-equip-row">
+            <input class="create-equip-input" type="text" placeholder="e.g. None — open mat space">
+            <button class="create-equip-del" onclick="removeCreateEquip(this)" title="Remove">×</button>
+          </div>
+        </div>
+        <button class="create-add-equip" onclick="addCreateEquip()">＋ Add equipment item</button>
+      </div>
+
+      <!-- STEPS -->
+      <div class="create-field">
+        <div class="create-label">Steps <span>how to run it</span></div>
+        <div class="create-steps-list" id="createStepsList">
+          <div class="create-step-row">
+            <div class="create-step-num">1</div>
+            <textarea class="create-step-input" rows="2" placeholder="Describe the first step…"></textarea>
+            <button class="create-step-del" onclick="removeCreateStep(this)" title="Remove">×</button>
+          </div>
+        </div>
+        <button class="create-add-step" onclick="addCreateStep()">＋ Add step</button>
+      </div>
+    </div>
+
+    <div class="create-save-bar">
+      <button class="create-cancel-btn" onclick="closeModal('createModal')">Cancel</button>
+      <button class="create-save-btn" onclick="saveCreatedActivity()">Save Activity</button>
+    </div>
+  </div>
+</div>
+
+<!-- LESSON DESIGNER MODAL -->
+<div class="modal-backdrop" id="lessonModal">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title">📋 Lesson Designer</span>
+      <button class="modal-close" onclick="closeModal('lessonModal')">✕</button>
+    </div>
+
+    <!-- Duration setup -->
+    <div class="lesson-setup">
+      <div class="lesson-dur-label">Session Duration</div>
+      <div class="lesson-dur-presets">
+        <button class="dur-preset" onclick="setDuration(30)">30 min</button>
+        <button class="dur-preset" onclick="setDuration(45)">45 min</button>
+        <button class="dur-preset active" onclick="setDuration(60)">60 min</button>
+        <button class="dur-preset" onclick="setDuration(90)">90 min</button>
+        <button class="dur-preset" onclick="setDuration(120)">2 hrs</button>
+      </div>
+      <div class="lesson-dur-custom">
+        <button class="dur-adj" onclick="adjustDuration(-5)">－</button>
+        <div class="dur-display"><span id="lessonDurDisplay">60</span><span class="dur-unit">min</span></div>
+        <button class="dur-adj" onclick="adjustDuration(5)">＋</button>
+      </div>
+      <input type="hidden" id="lessonDuration" value="60">
+    </div>
+
+    <!-- Time bar -->
+    <div class="lesson-time-bar"><div class="lesson-time-fill" id="lessonFill" style="width:0%"></div></div>
+    <div class="lesson-time-label">
+      <span id="lessonUsed">0 min used</span>
+      <span id="lessonLeft">60 min total</span>
+    </div>
+
+    <!-- Current plan slots -->
+    <div id="lessonSlots" class="lesson-slots"></div>
+
+    <!-- Add activities picker -->
+    <div class="lesson-add-section">
+      <div class="lesson-add-label">Add Activity</div>
+      <div class="lesson-accordion" id="lessonAccordion"></div>
+    </div>
+
+    <!-- Actions -->
+    <div class="lesson-actions">
+      <button class="lesson-clear-btn" onclick="clearLesson()">Clear</button>
+      <button class="lesson-save-btn" onclick="promptSaveLesson()">💾 Save</button>
+      <button class="lesson-print-btn" onclick="printLesson()">Print ↗</button>
+    </div>
+
+    <!-- Save name bar (hidden until Save tapped) -->
+    <div class="lesson-name-bar" id="lessonNameBar">
+      <input class="lesson-name-input" id="lessonNameInput" type="text" placeholder="Name this lesson plan…" maxlength="60">
+      <button class="lesson-name-ok" onclick="confirmSaveLesson()">Save</button>
+      <button class="lesson-name-x" onclick="cancelSaveLesson()">✕</button>
+    </div>
+
+    <!-- Saved lessons -->
+    <div class="lesson-saved-section">
+      <div class="lesson-saved-hdr" onclick="toggleSavedList()">
+        <span class="lesson-saved-hdr-title">💾 Saved Lessons</span>
+        <span class="lesson-saved-count" id="savedLessonCount">0 saved</span>
+        <span class="lesson-saved-arrow" id="savedListArrow">▾</span>
+      </div>
+      <div class="lesson-saved-list" id="savedLessonList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- GLOSSARY MODAL -->
+<div class="modal-backdrop" id="glossaryModal">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title">Muay Thai Glossary</span>
+      <button class="modal-close" onclick="closeModal('glossaryModal')">✕</button>
+    </div>
+    <div class="gloss-section">
+      <div class="gloss-cat">The 8 Weapons (แปดอาวุธ)</div>
+      <div class="gloss-item"><div class="gloss-term">Jab<span class="gloss-thai">หมัดตรงซ้าย</span></div><div class="gloss-def">Lead-hand straight punch — fast, sets up combinations. The most-thrown strike in any fight.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Cross<span class="gloss-thai">หมัดตรงขวา</span></div><div class="gloss-def">Rear-hand straight punch — your power hand. Thrown from the hip with full body rotation.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Hook<span class="gloss-thai">หมัดเหวี่ยง</span></div><div class="gloss-def">Lateral circular punch targeting the jaw or body. Either hand; elbow at shoulder height.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Uppercut<span class="gloss-thai">หมัดเสย</span></div><div class="gloss-def">Upward punch targeting the chin — effective at close range or breaking a guard.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Teep<span class="gloss-thai">ถีบ / เตะตรง</span></div><div class="gloss-def">Front push kick — used to maintain distance, disrupt balance, and score. Either leg.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Roundhouse<span class="gloss-thai">เตะแข้ง</span></div><div class="gloss-def">Thai-style roundhouse kick — lands with the shin. Targets body, head, or legs.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Knee<span class="gloss-thai">เข่า</span></div><div class="gloss-def">Knee strike — delivered straight, diagonal, or flying. Devastating in and out of clinch.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Elbow<span class="gloss-thai">ศอก</span></div><div class="gloss-def">Elbow strike — horizontal, diagonal, downward, or spinning. The most dangerous short weapon.</div></div>
+    </div>
+    <div class="gloss-section">
+      <div class="gloss-cat">Stances &amp; Footwork</div>
+      <div class="gloss-item"><div class="gloss-term">Orthodox<span class="gloss-thai">ท่าปกติ</span></div><div class="gloss-def">Standard stance: left foot forward, right back. Left is the lead (jab) hand.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Southpaw<span class="gloss-thai">ท่าซ้าย</span></div><div class="gloss-def">Mirrored stance: right foot forward, left back. Common for left-dominant fighters.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Switch stance<span class="gloss-thai">สลับท่า</span></div><div class="gloss-def">Changing between orthodox and southpaw mid-fight to create angle advantages.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Pivot<span class="gloss-thai">หมุน</span></div><div class="gloss-def">Rotating on the ball of the lead foot — used defensively after a check or block.</div></div>
+    </div>
+    <div class="gloss-section">
+      <div class="gloss-cat">Defensive Techniques</div>
+      <div class="gloss-item"><div class="gloss-term">Check<span class="gloss-thai">การแขวน</span></div><div class="gloss-def">Lifting the knee to block a leg kick with the shin — protects the thigh and scores.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Slip<span class="gloss-thai">หลบ</span></div><div class="gloss-def">Moving the head off the centre line to avoid a punch — always followed by a counter.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Bob &amp; Weave</div><div class="gloss-def">Bending at the knees and moving the head in a U-shape under a hook to enter inside range.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Cover<span class="gloss-thai">กัน</span></div><div class="gloss-def">Raising both arms to shield the head and body — a passive block.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Parry<span class="gloss-thai">ปัด</span></div><div class="gloss-def">Deflecting an incoming punch with an open hand — redirects force rather than absorbing it.</div></div>
+    </div>
+    <div class="gloss-section">
+      <div class="gloss-cat">The Clinch (การล็อก)</div>
+      <div class="gloss-item"><div class="gloss-term">Clinch<span class="gloss-thai">การล็อก</span></div><div class="gloss-def">Close-range grappling position — central to Muay Thai strategy.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Double collar tie<span class="gloss-thai">จับคอสองมือ</span></div><div class="gloss-def">Both hands behind the opponent's neck — dominant clinch position; enables knees and throws.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Single collar tie<span class="gloss-thai">จับคอมือเดียว</span></div><div class="gloss-def">One hand behind the neck — used to steer an opponent or set up a diagonal knee.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Dump<span class="gloss-thai">การโยน</span></div><div class="gloss-def">Off-balancing a clinched opponent so they fall — scores points and breaks rhythm.</div></div>
+    </div>
+    <div class="gloss-section">
+      <div class="gloss-cat">Common Combinations</div>
+      <div class="gloss-item"><div class="gloss-term">1-2</div><div class="gloss-def">Jab → Cross. The foundational combination in all striking arts.</div></div>
+      <div class="gloss-item"><div class="gloss-term">1-2-3</div><div class="gloss-def">Jab → Cross → Hook. Adds a lateral hook to catch the opponent moving.</div></div>
+      <div class="gloss-item"><div class="gloss-term">1-2-body kick</div><div class="gloss-def">Jab → Cross → Rear leg roundhouse to the body. The most common Muay Thai entry.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Teep-kick</div><div class="gloss-def">Teep to reset distance → follow with a roundhouse. Uses the teep to create kick range.</div></div>
+    </div>
+    <div class="gloss-section">
+      <div class="gloss-cat">Training Terms</div>
+      <div class="gloss-item"><div class="gloss-term">Kru<span class="gloss-thai">ครู</span></div><div class="gloss-def">Teacher or trainer — the correct title for a Muay Thai coach.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Wai Kru<span class="gloss-thai">ไหว้ครู</span></div><div class="gloss-def">Pre-fight ritual bow and dance — pays respect to trainers, gym, and the sport.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Ram Muay<span class="gloss-thai">รำมวย</span></div><div class="gloss-def">The ceremonial dance during Wai Kru — each gym has its own unique style.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Mongkol<span class="gloss-thai">มงคล</span></div><div class="gloss-def">Sacred headband worn during Wai Kru — given by trainer, removed before the fight.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Pra Jiad<span class="gloss-thai">ประเจียด</span></div><div class="gloss-def">Armbands worn during fights — believed to bring luck and protection.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Thai pads<span class="gloss-thai">เป้ามวย</span></div><div class="gloss-def">Curved forearm pads — used to practise punches, kicks, elbows, and knees.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Focus mitts<span class="gloss-thai">เป้าหมัด</span></div><div class="gloss-def">Smaller hand-held targets for punching combinations — emphasise speed and accuracy.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Kick shield<span class="gloss-thai">เป้าเตะ</span></div><div class="gloss-def">Large flat pad for absorbing full-power kicks and knees during drilling.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Sparring<span class="gloss-thai">ซ้อมชก</span></div><div class="gloss-def">Controlled practice fighting — the closest simulation to a real fight in training.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Shadow boxing<span class="gloss-thai">เงาชก</span></div><div class="gloss-def">Solo practice against an imaginary opponent — essential for form and flow.</div></div>
+    </div>
+    <div class="gloss-section">
+      <div class="gloss-cat">Scoring &amp; Competition</div>
+      <div class="gloss-item"><div class="gloss-term">5-point system</div><div class="gloss-def">Thai scoring: dominant fighter wins the round. Aggression, technique, and damage all weighted.</div></div>
+      <div class="gloss-item"><div class="gloss-term">KO / TKO</div><div class="gloss-def">Knockout / Technical knockout — fight ends when a fighter cannot continue.</div></div>
+      <div class="gloss-item"><div class="gloss-term">8 limbs<span class="gloss-thai">แปดอาวุธ</span></div><div class="gloss-def">Two fists, two elbows, two knees, and two feet — the full Muay Thai arsenal.</div></div>
+      <div class="gloss-item"><div class="gloss-term">Nakmuay<span class="gloss-thai">นักมวย</span></div><div class="gloss-def">A Muay Thai fighter — used with pride for any practitioner.</div></div>
+    </div>
+    <div class="modal-footer">
+      <button class="again-btn" onclick="closeModal('glossaryModal')">Close Glossary ✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- COMBOS MODAL -->
+<div class="modal-backdrop" id="combosModal">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title">Legacy's Combos</span>
+      <button class="modal-close" onclick="closeModal('combosModal')">✕</button>
+    </div>
+    <div class="combo-tab-row">
+      <button class="combo-tab active" onclick="showComboPanel(this,'cp-strikes')">Strikes</button>
+      <button class="combo-tab" onclick="showComboPanel(this,'cp-defence')">Defence</button>
+      <button class="combo-tab" onclick="showComboPanel(this,'cp-punches')">Punches</button>
+      <button class="combo-tab" onclick="showComboPanel(this,'cp-elbows')">Elbows</button>
+      <button class="combo-tab" onclick="showComboPanel(this,'cp-kicks')">Kicks</button>
+      <button class="combo-tab" onclick="showComboPanel(this,'cp-lowkick')">Low Kicks</button>
+      <button class="combo-tab" onclick="showComboPanel(this,'cp-teep')">Teeps</button>
+      <button class="combo-tab" onclick="showComboPanel(this,'cp-knee')">Knees</button>
+      <button class="combo-tab" onclick="showComboPanel(this,'cp-kickstart')">Kick-Start</button>
+    </div>
+
+    <!-- STRIKES -->
+    <div class="combo-panel active" id="cp-strikes">
+      <div class="combo-cat">Major Single Strike Attacks</div>
+      <div class="combo-item"><div class="combo-num">01</div><div class="combo-text"><b>Jab</b></div></div>
+      <div class="combo-item"><div class="combo-num">02</div><div class="combo-text"><b>Cross</b></div></div>
+      <div class="combo-item"><div class="combo-num">03</div><div class="combo-text"><b>Rear up elbow</b></div></div>
+      <div class="combo-item"><div class="combo-num">04</div><div class="combo-text"><b>Lead up elbow</b></div></div>
+      <div class="combo-item"><div class="combo-num">05</div><div class="combo-text"><b>Rear side elbow</b></div></div>
+      <div class="combo-item"><div class="combo-num">06</div><div class="combo-text"><b>Lead side elbow</b></div></div>
+      <div class="combo-item"><div class="combo-num">07</div><div class="combo-text"><b>Rear swing kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">08</div><div class="combo-text"><b>Lead swing kick</b> (switch kick)</div></div>
+      <div class="combo-item"><div class="combo-num">09</div><div class="combo-text"><b>Rear low kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">10</div><div class="combo-text"><b>Rear push kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">11</div><div class="combo-text"><b>Lead push kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">12</div><div class="combo-text"><b>Rear knee</b></div></div>
+      <div class="combo-item"><div class="combo-num">13</div><div class="combo-text"><b>Lead knee</b> (switch knee)</div></div>
+    </div>
+
+    <!-- DEFENCE -->
+    <div class="combo-panel" id="cp-defence">
+      <div class="combo-cat">Defences</div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Parrying punches</div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Blocking against punches</div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Shin blocks against kicks</div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Arm-shield blocks against kicks</div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Dracula guard</div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Catching kicks</div></div>
+      <div class="combo-cat">Counter Strikes</div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Parry any punch <span style="color:var(--red)">→</span> <b>swing kick</b> counter</div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Parry any punch <span style="color:var(--red)">→</span> <b>straight knee</b> counter</div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Shin block <span style="color:var(--red)">→</span> <b>swing kick</b> counter</div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Counter the cross with a <b>rear swing kick</b> or <b>rear low kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Counter the jab with a <b>switch kick</b></div></div>
+    </div>
+
+    <!-- PUNCHES -->
+    <div class="combo-panel" id="cp-punches">
+      <div class="combo-note">All hooks are lead hooks · Jabs or crosses can be substituted for uppercuts</div>
+      <div class="combo-cat">Basic Punching Combos</div>
+      <div class="combo-item"><div class="combo-num">01</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b></div></div>
+      <div class="combo-item"><div class="combo-num">02</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b></div></div>
+      <div class="combo-item"><div class="combo-num">03</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Hook</b></div></div>
+      <div class="combo-item"><div class="combo-num">04</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Cross</b></div></div>
+      <div class="combo-item"><div class="combo-num">05</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b></div></div>
+      <div class="combo-item"><div class="combo-num">06</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Lead body hook</b></div></div>
+      <div class="combo-item"><div class="combo-num">07</div><div class="combo-text"><b>Fake jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Lead hook</b></div></div>
+    </div>
+
+    <!-- ELBOWS -->
+    <div class="combo-panel" id="cp-elbows">
+      <div class="combo-cat">Elbow Focused Combos</div>
+      <div class="combo-item"><div class="combo-num">01</div><div class="combo-text"><b>Lead up elbow</b> <span style="color:var(--red)">→</span> <b>Rear side elbow</b></div></div>
+      <div class="combo-item"><div class="combo-num">02</div><div class="combo-text"><b>Lead side elbow</b> <span style="color:var(--red)">→</span> <b>Rear up elbow</b></div></div>
+      <div class="combo-item"><div class="combo-num">03</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Lead up elbow</b> <span style="color:var(--red)">→</span> <b>Rear side elbow</b></div></div>
+      <div class="combo-item"><div class="combo-num">04</div><div class="combo-text">Pull down opponent guard <span style="color:var(--red)">→</span> <b>Side elbow</b></div></div>
+      <div class="combo-item"><div class="combo-num">05</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Lead side elbow</b> <span style="color:var(--red)">→</span> <b>Rear up elbow</b> <span style="color:var(--red)">·</span> close distance</div></div>
+    </div>
+
+    <!-- KICKS -->
+    <div class="combo-panel" id="cp-kicks">
+      <div class="combo-cat">Kick Focused Combos</div>
+      <div class="combo-item"><div class="combo-num">01</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Rear swing kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">02</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Rear swing kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">03</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Switch lead kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">04</div><div class="combo-text"><b>Cross</b> <span style="color:var(--red)">→</span> <b>Switch lead kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">05</div><div class="combo-text"><b>Cross</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Rear swing kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">06</div><div class="combo-text"><b>Hook</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Lead swing kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">07</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Swing kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">08</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Lead uppercut</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Switch kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">09</div><div class="combo-text"><b>Inside lead kick</b> <span style="color:var(--red)">→</span> <b>Cross</b></div></div>
+      <div class="combo-item"><div class="combo-num">10</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Body cross</b> <span style="color:var(--red)">→</span> <b>Lead hook</b> <span style="color:var(--red)">→</span> <b>Low kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">11</div><div class="combo-text"><b>Lead teep</b> <span style="color:var(--red)">→</span> <b>Rear swing kick</b> ×2</div></div>
+      <div class="combo-item"><div class="combo-num">12</div><div class="combo-text"><b>Rear swing kick</b> <span style="color:var(--red)">→</span> <b>Lead teep</b></div></div>
+      <div class="combo-item"><div class="combo-num">13</div><div class="combo-text"><b>Cross</b> <span style="color:var(--red)">→</span> <b>Switch kick</b> ×2</div></div>
+    </div>
+
+    <!-- LOW KICKS -->
+    <div class="combo-panel" id="cp-lowkick">
+      <div class="combo-cat">Low Kick Focused Combos</div>
+      <div class="combo-item"><div class="combo-num">01</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Low kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">02</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Low kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">03</div><div class="combo-text"><b>Cross</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Low kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">04</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Low kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">05</div><div class="combo-text"><b>Rear uppercut</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Low kick</b></div></div>
+    </div>
+
+    <!-- TEEPS -->
+    <div class="combo-panel" id="cp-teep">
+      <div class="combo-note">Timing teeps (lead especially) vs swing kicks is critical. An effective teep opens up a wide variety of combinations across all ranges.</div>
+      <div class="combo-cat">Teep Focused Combos</div>
+      <div class="combo-item"><div class="combo-num">01</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Lead teep</b> <span style="color:var(--red)">→</span> fake lead teep <span style="color:var(--red)">→</span> any rear weapon based on range</div></div>
+      <div class="combo-item"><div class="combo-num">02</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Rear swing kick</b> <span style="color:var(--red)">→</span> <b>Lead teep</b></div></div>
+      <div class="combo-item"><div class="combo-num">03</div><div class="combo-text"><b>Teep</b> <span style="color:var(--red)">→</span> fake teep <span style="color:var(--red)">→</span> <b>Rear swing kick</b> (or low)</div></div>
+      <div class="combo-item"><div class="combo-num">04</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Lead teep</b> <span style="color:var(--red)">→</span> <b>Rear face teep</b></div></div>
+      <div class="combo-item"><div class="combo-num">05</div><div class="combo-text"><b>Swing kick</b> <span style="color:var(--red)">→</span> fake swing kick <span style="color:var(--red)">→</span> <b>Rear teep</b></div></div>
+    </div>
+
+    <!-- KNEES -->
+    <div class="combo-panel" id="cp-knee">
+      <div class="combo-note">Knees are great counters after blocking kicks or parrying punches.</div>
+      <div class="combo-cat">Knee Focused Combos</div>
+      <div class="combo-item"><div class="combo-num">01</div><div class="combo-text"><b>Cross</b> <span style="color:var(--red)">→</span> <b>Rear knee</b></div></div>
+      <div class="combo-item"><div class="combo-num">02</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Switch knee</b></div></div>
+      <div class="combo-item"><div class="combo-num">03</div><div class="combo-text"><b>Jab</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Switch knee</b></div></div>
+      <div class="combo-item"><div class="combo-num">04</div><div class="combo-text"><b>Lead hook</b> <span style="color:var(--red)">→</span> <b>Rear knee</b></div></div>
+      <div class="combo-item"><div class="combo-num">05</div><div class="combo-text"><b>Cross</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Rear knee</b></div></div>
+      <div class="combo-item"><div class="combo-num">06</div><div class="combo-text"><b>Lead teep</b> <span style="color:var(--red)">→</span> fake lead teep <span style="color:var(--red)">→</span> <b>Rear knee</b></div></div>
+      <div class="combo-cat">Counter Knee Setups</div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Parry jab <span style="color:var(--red)">→</span> <b>Rear knee</b></div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Parry cross <span style="color:var(--red)">→</span> <b>Switch knee</b></div></div>
+      <div class="combo-item"><div class="combo-num">—</div><div class="combo-text">Either side shin block against kick <span style="color:var(--red)">→</span> either side <b>knee</b></div></div>
+    </div>
+
+    <!-- KICK-START -->
+    <div class="combo-panel" id="cp-kickstart">
+      <div class="combo-cat">Combos Starting with a Kick</div>
+      <div class="combo-item"><div class="combo-num">01</div><div class="combo-text"><b>Rear swing kick</b> <span style="color:var(--red)">→</span> <b>Cross</b></div></div>
+      <div class="combo-item"><div class="combo-num">02</div><div class="combo-text"><b>Switch kick</b> <span style="color:var(--red)">→</span> <b>Cross</b></div></div>
+      <div class="combo-item"><div class="combo-num">03</div><div class="combo-text"><b>Switch kick</b> <span style="color:var(--red)">→</span> <b>Cross</b> <span style="color:var(--red)">→</span> <b>Hook</b> <span style="color:var(--red)">→</span> <b>Low kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">04</div><div class="combo-text"><b>Lead push kick</b> <span style="color:var(--red)">→</span> <b>Rear swing kick</b></div></div>
+      <div class="combo-item"><div class="combo-num">05</div><div class="combo-text"><b>Rear push kick</b> <span style="color:var(--red)">→</span> <b>Lead swing kick</b></div></div>
+    </div>
+
+    <div class="modal-footer">
+      <button class="again-btn" onclick="closeModal('combosModal')">Close ✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- ACTIVITIES LIST MODAL -->
+<div class="modal-backdrop" id="activitiesModal">
+  <div class="modal">
+    <div class="modal-header">
+      <span class="modal-title" id="actModalTitle">All Activities</span>
+      <button class="modal-close" onclick="closeActivitiesList()">✕</button>
+    </div>
+    <div class="act-filter-row" id="actFilterRow">
+      <button class="act-tab active" onclick="filterActList(this,'all')">All</button>
+      <button class="act-tab" onclick="filterActList(this,'warmup')">Warm-up</button>
+      <button class="act-tab" onclick="filterActList(this,'cooldown')">Cool-down</button>
+      <button class="act-tab" onclick="filterActList(this,'game')">Games</button>
+      <button class="act-tab" onclick="filterActList(this,'drill')">Drills</button>
+    </div>
+    <div id="actListBody"></div>
+    <div id="actDetailBody" style="display:none"></div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="brand-name">
+    <span class="brand-english">BURGEON</span>
+    <span class="brand-chinese">魔易泰泰拳</span>
+  </div>
+  <div style="display:flex;align-items:center;gap:8px">
+    <span style="font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:3px;color:var(--red);text-transform:uppercase">Muay Thai</span>
+    <button class="tour-trigger-btn" onclick="startTour()">? Tour</button>
+  </div>
+</header>
+<div class="nav-bar">
+  <button class="nav-btn" onclick="openModal('activitiesModal');renderActList('all')">☰ All</button>
+  <button class="nav-btn" onclick="openModal('combosModal')">⚡ Combos</button>
+  <button class="nav-btn" onclick="openModal('glossaryModal')">📖 Glossary</button>
+  <button class="nav-btn create" onclick="openCreateModal()">✏️ Create</button>
+  <button class="nav-btn lesson" onclick="openLessonDesigner()">📋 Lesson</button>
+  <button class="nav-btn edit" onclick="openEditModal()">⚙ Edit</button>
+</div>
+
+<!-- LANGUAGE SWITCHER -->
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="setLang('en')">🇬🇧 English</button>
+  <button class="lang-btn" onclick="setLang('zh')">🇨🇳 中文</button>
+  <button class="lang-btn" onclick="setLang('th')">🇹🇭 ภาษาไทย</button>
+</div>
+
+<!-- FILTERS -->
+<div class="filter-section">
+  <div class="filter-label">Category</div>
+  <div class="chips" id="chips">
+    <button class="chip active" data-type="all">🥊 All 65</button>
+    <button class="chip" data-type="warmup">🔥 Warm-up</button>
+    <button class="chip" data-type="cooldown">❄️ Cool-down</button>
+    <button class="chip" data-type="game">🎯 Games</button>
+    <button class="chip" data-type="drill">⚔️ Drills</button>
+  </div>
+</div>
+
+<!-- GENERATE -->
+<div class="generate-wrap">
+  <button class="generate-btn" id="genBtn">🎲 Generate Activity</button>
+  <button class="all-btn" onclick="openModal('activitiesModal');renderActList('all')">☰ All</button>
+</div>
+
+<!-- COUNTER -->
+<div class="counter-strip" id="counterStrip" style="display:none">
+  <span class="count-chip">Shown: <span id="countNum">0</span></span>
+  <span class="count-chip">·</span>
+  <span class="count-chip">Pool: <span id="poolNum">65</span></span>
+</div>
+
+<!-- CARD AREA -->
+<div id="cardArea">
+  <div class="empty-state">
+    <svg class="empty-icon" viewBox="0 0 60 60" fill="none">
+      <circle cx="30" cy="30" r="28" stroke="#555" stroke-width="1.5"/>
+      <path d="M20 24 L20 36 L28 36 C32 36 35 34 35 31 C35 28 32 26.5 30 26 C31.5 25.5 33 24.5 33 22 C33 19 30.5 18 27 18 L20 18 Z" stroke="#555" stroke-width="1.5" fill="none"/>
+      <path d="M36 22 C40 22 42 24 42 27 C42 30 40 32 36 32 L34 32" stroke="#555" stroke-width="1.5" fill="none"/>
+    </svg>
+    <div class="empty-title">Ready to Train</div>
+    <div class="empty-sub">Select a category and generate an activity</div>
+  </div>
+</div>
+
+</div><!-- end app-wrap -->
+
+<script>
+const activities = [
+  // WARM-UPS
+  {type:"warmup",name:"Shadow Boxing Relay",tagline:"Pairs race through escalating shadow combinations",time:"8 min",group:"4–16",intensity:"Medium",equipment:["None — open mat space"],steps:["Split into two even teams, line up behind a start line","Fighter 1 throws a 4-hit combo (jab-cross-hook-kick), then tags teammate","Next fighter mirrors the combo — any miss = restart from that fighter","Team that completes 3 full rounds first wins; add a strike each round"]},
+  {type:"warmup",name:"Mirror Drill",tagline:"Footwork and reaction — shadow your partner exactly",time:"6 min",group:"2–20",intensity:"Low",equipment:["None"],steps:["Pairs face each other in fighting stance, 1m apart","One fighter leads — moves forward, back, left, right","Partner mirrors every movement in real time; no collisions","Switch leader every 90 seconds; increase speed each set"]},
+  {type:"warmup",name:"Dynamic Kick Chain",tagline:"Build a combo chain — break it and you owe burpees",time:"7 min",group:"6–16",intensity:"Medium",equipment:["None — open mat space"],steps:["Stand in a line — Fighter 1 throws a low kick","Fighter 2 repeats that kick and adds a teep","Fighter 3 repeats both and adds a knee","Whoever breaks the chain does 10 burpees and restarts a new chain"]},
+  {type:"warmup",name:"Jump Rope Countdown",tagline:"Count down from 100 as a team without dropping",time:"5 min",group:"Any",intensity:"Medium",equipment:["Jump ropes (1 per person)"],steps:["Everyone starts jumping simultaneously","Group counts jumps aloud together — starting at 100 down to 0","Miss a jump? The whole team restarts from the last checkpoint","First team or individual to hit 0 wins"]},
+  {type:"warmup",name:"Circle Tag",tagline:"Chase your target while fleeing your hunter",time:"6 min",group:"8–20",intensity:"High",equipment:["None — open space"],steps:["Form a large circle, everyone in fighting stance","Secretly assign each person a target and a hunter","On GO — move to stay between your hunter and your target","Coach calls FREEZE every 30 sec — closest fighter to their target scores"]},
+  {type:"warmup",name:"Medicine Ball Pass",tagline:"Fast hands, core activation, team rhythm",time:"6 min",group:"6–12",intensity:"Medium",equipment:["Medicine ball (4–6 kg)"],steps:["Stand in a circle, 1.5m spacing between each fighter","Chest pass the med ball around — no drops allowed","Increase speed every 30 seconds","Drop? Whole team does 5 push-ups and resets pace"]},
+  {type:"warmup",name:"Plank Hold Roulette",tagline:"Roll the dice — hold the position",time:"7 min",group:"Any",intensity:"Medium",equipment:["Dice or phone randomiser","Mat"],steps:["Each number = a plank variation: 1=standard, 2=side L, 3=side R, 4=shoulder taps, 5=low plank, 6=one-leg raised","Roll — everyone holds 30 seconds","5 rounds total; fighter who breaks first does 5 push-ups","Rest 20 seconds between rolls"]},
+  {type:"warmup",name:"Animal Movement Circuit",tagline:"Bear crawl, crab walk, inchworm — full mobility warm",time:"7 min",group:"Any",intensity:"Medium",equipment:["Open mat — 10m minimum"],steps:["Bear crawl length of mat and back (hips low, knees 2cm off ground)","Crab walk width of mat (belly up, hands and feet)","Frog jumps — 10 reps on the spot, maximum height","Inchworm — walk hands out to plank, walk feet to hands, repeat x5; aim for 3 rounds"]},
+  {type:"warmup",name:"Stance Switch Race",tagline:"React and change stance on command — no lag allowed",time:"5 min",group:"Any",intensity:"Low",equipment:["None"],steps:["Everyone in orthodox stance, moving freely around the mat","Coach shouts SWITCH — all change to southpaw instantly","Slowest fighter does 5 air teeps","Increase frequency until it is near-continuous"]},
+  {type:"warmup",name:"Push-Up Pass",tagline:"Pass the glove under your body while holding plank",time:"6 min",group:"Any even number",intensity:"Medium",equipment:["One boxing glove per pair"],steps:["Pairs face each other in push-up position, heads 50cm apart","Pass the glove back and forth — right to left hand each exchange","Target is 20 complete exchanges","Add a full push-up between each pass to increase difficulty"]},
+  {type:"warmup",name:"Resistance Band Walk",tagline:"Hip and glute activation — protect the knees for kicking",time:"6 min",group:"Any",intensity:"Low",equipment:["Resistance bands (light–medium, 1 per fighter)"],steps:["Band around ankles, feet shoulder-width, slight knee bend","Walk laterally: 10 steps left, 10 steps right — 3 sets","Monster walk forward 10m, reverse 10m — 3 sets","Finish with clamshells: lying on side, 20 reps each leg"]},
+  {type:"warmup",name:"Footwork Freeze Tag",tagline:"Classic freeze tag — Muay Thai footwork only, no running",time:"7 min",group:"8–16",intensity:"Medium",equipment:["Cones to define play area"],steps:["Define the play area — 2 fighters are taggers","Everyone moves using only Muay Thai footwork (no jogging)","Tagged fighters freeze in stance — teammate ducks under arm to free them","Taggers win if all fighters frozen within 3 minutes; rotate taggers"]},
+  {type:"warmup",name:"Speed Ladder Shadow Boxing",tagline:"Footwork patterns into full shadow combos",time:"8 min",group:"Any",intensity:"Medium",equipment:["Agility ladder","Open space beyond the ladder"],steps:["Set ladder flat — start with two-feet-in-each-rung pattern","Exit and immediately throw a 3-hit shadow combo","Return to orthodox and repeat with a different entry pattern","3 patterns x 5 reps = one round; complete 3 rounds"]},
+  {type:"warmup",name:"Kneeling Guard Pass Race",tagline:"Ground mobility and core activation as a head-to-head race",time:"8 min",group:"Pairs",intensity:"Medium",equipment:["Mats"],steps:["Pairs: one fighter in guard on the mat, one kneeling outside","Kneeling fighter tries to pass to side control; guard fighter resists (no submissions)","First to pass cleanly scores; switch roles immediately","3 rounds each — track scores on a whiteboard"]},
+  {type:"warmup",name:"10-Count Sprint",tagline:"Max-effort burst on every count — jog in between",time:"10 min",group:"Any",intensity:"High",equipment:["Open mat or corridor — 20m minimum"],steps:["Everyone jogs at light pace around the space","Coach counts 1–10 aloud at a medium pace","On each number, every fighter sprints at 100% for 2 seconds then returns to jog","8 full sets total; 30 seconds full rest between sets"]},
+  // NEW PAIR & TEAM WARM-UPS
+  {type:"warmup",name:"Knee Tap Race",tagline:"Tag your partner's knee before they tag yours",time:"6 min",group:"Pairs",intensity:"Medium",equipment:["None — open mat space"],steps:["Partners face each other in fighting stance, arms out","Goal: tap the outside of your partner's front knee before they tap yours","No grabbing, no headhunting — knee level only","First to 10 clean taps wins the round; switch partners every round"]},
+  {type:"warmup",name:"Shoulder Tap Blitz",tagline:"Touch the shoulder, avoid the touch — full-speed reaction game",time:"6 min",group:"Pairs",intensity:"Medium",equipment:["None"],steps:["Partners face each other — arms slightly raised, fighting stance","Reach in and tap either shoulder before partner reacts","Defend by moving, parrying or ducking — no grabbing","Best of 15 touches per round; 3 rounds then rotate partners"]},
+  {type:"warmup",name:"Back-to-Back Relay",tagline:"Linked pair races against every other pair",time:"8 min",group:"6–16",intensity:"High",equipment:["Cones — 2 per pair","Open mat 15m long"],steps:["Pairs stand back-to-back and link arms at the elbow","Race 15m to the cone and back without unlinking","If you separate, stop and re-link before moving","Fastest pair across 3 heats wins; loser pair does 10 air squats"]},
+  {type:"warmup",name:"Partner Mirroring Combo",tagline:"Follow every movement your partner makes — perfectly",time:"7 min",group:"Pairs",intensity:"Low",equipment:["None"],steps:["Partners face each other 1m apart in stance","Leader throws a slow 3-hit shadow combo — partner mirrors simultaneously","No lag allowed — must move at exactly the same speed","Swap leader every 90 seconds; progress to 5-hit combos"]},
+  {type:"warmup",name:"Chain Shadow Sprint",tagline:"Team runs a shadow combo chain — break it and sprint",time:"8 min",group:"4–12",intensity:"High",equipment:["None — open mat"],steps:["Line up; Fighter 1 throws any combo of 3 hits as shadow boxing","Fighter 2 must throw the same combo immediately after Fighter 1 finishes","If anyone breaks the sequence or pauses, whole team sprints the mat","Build to 5-person chains; coach speeds up the call"]},
+  // COOL-DOWNS
+  {type:"cooldown",name:"Partner Stretch Circle",tagline:"Full group seated stretch with guided counting",time:"10 min",group:"Any",intensity:"Low",equipment:["Yoga mats (optional)"],steps:["Everyone sits in a large circle facing inward","Coach calls a stretch — hips, hamstrings, shoulders, neck in sequence","Hold each position for 30 seconds, count aloud as a group","Finish with 2 minutes lying flat, eyes closed, slow deep breathing"]},
+  {type:"cooldown",name:"Breathing Ladder",tagline:"Guided progressive breathing to lower heart rate",time:"8 min",group:"Any",intensity:"Low",equipment:["None"],steps:["Everyone stands or sits — hands resting on belly","Box breathing: inhale 4, hold 4, exhale 4 — 5 rounds","Progress to 4-7-8 breathing for 5 rounds","Finish with 10 slow natural breaths, no counting, eyes closed"]},
+  {type:"cooldown",name:"Foam Roller Flow",tagline:"Self-myofascial release for calves, quads, IT band, and back",time:"10 min",group:"Any",intensity:"Low",equipment:["Foam rollers (1 per 2 fighters)","Mats"],steps:["Calves: 30 slow rolls each leg, pause on tight spots","IT band / outer thigh: roll from hip to knee — 30 sec each side","Quads: face down, roll from hip to knee","Upper back: hands behind head, roll thoracic spine gently 30 sec"]},
+  {type:"cooldown",name:"Static Thai Stretch Sequence",tagline:"Traditional flexibility flow — hips, quads, and spine",time:"12 min",group:"Any",intensity:"Low",equipment:["Mats"],steps:["Standing: 60 seconds shoulder and neck rolls — slow and full circle","Seated pigeon pose: 90 seconds each side for deep hip opening","Lying quad stretch: 60 seconds each leg, knee pulled toward glute","Supine twist: 60 seconds each side; end in child's pose for 2 minutes"]},
+  {type:"cooldown",name:"Partner Back Massage",tagline:"Knuckle roll down the trapezius — fighters look after fighters",time:"6 min",group:"Pairs",intensity:"Low",equipment:["Mats"],steps:["Sit cross-legged — partner kneels behind","Using loose knuckles, roll slowly down each side of the spine","Work across the trapezius from neck to shoulder blade","Swap after 3 minutes; communicate pressure clearly"]},
+  {type:"cooldown",name:"Visualisation Cool-Down",tagline:"Mental rehearsal: review, reset, and affirm",time:"8 min",group:"Any",intensity:"Low",equipment:["Mats","Quiet space"],steps:["Lie flat, eyes closed — slow your breath for 2 minutes","Coach guides: visualise your best kick today — feel the contact","Replay your favourite combination in your mind 3 times slowly","End with 3 deep breaths and silently affirm one technical goal for next class"]},
+  {type:"cooldown",name:"Shake Out and Reset",tagline:"Loosen every joint from fingers to ankles",time:"5 min",group:"Any",intensity:"Low",equipment:["None"],steps:["Stand loose — shake both hands vigorously for 20 seconds","Shake forearms, shoulders, let the whole upper body go loose","Hip circles: 10 rotations each direction, wide and slow","Shake each leg from ankle upward; finish with a full-body shimmy for 10 seconds"]},
+  {type:"cooldown",name:"Neck and Shoulder Release",tagline:"Essential recovery for clinch fighters — protect that neck",time:"7 min",group:"Any",intensity:"Low",equipment:["None"],steps:["Standing: 10 slow neck circles each direction, full range","Ear to shoulder hold: 30 seconds each side","Cross-body shoulder stretch: 30 seconds each arm","Interlace fingers behind back, open chest — hold 45 seconds; finish with 10 shoulder rolls each direction"]},
+  {type:"cooldown",name:"Hip Flexor and Lunge Flow",tagline:"Open hips for high kick mobility — the non-negotiable stretch",time:"10 min",group:"Any",intensity:"Low",equipment:["Mats"],steps:["Low lunge (crescent): hold 60 seconds each side","Lizard pose: front foot outside hand, drop back knee — 60 seconds each side","Side lunge: squat to one side, straight opposite leg — 30 seconds x 3","Standing figure-four balance: 45 seconds each leg"]},
+  {type:"cooldown",name:"Partner PNF Hamstring Stretch",tagline:"Contract-relax technique for the deepest stretch gains",time:"8 min",group:"Pairs",intensity:"Low",equipment:["Mats"],steps:["Lie on back — partner raises one straight leg to comfortable limit","Push leg INTO partner's hand for 5 seconds (contract the hamstring)","Relax — partner moves leg 5–10° further into the new range","Hold 30 seconds; repeat 3 cycles per leg, then switch roles"]},
+  // GAMES
+  {type:"game",name:"Tug of War",tagline:"Classic strength and teamwork battle",time:"10 min",group:"6–20",intensity:"High",equipment:["Rope (8–12 m)","Tape or cones for centre line"],steps:["Mark a centre line clearly","Divide evenly — balance heavier fighters across both teams","3-2-1 GO — pull continuously for 30 seconds","First team to drag the rope marker over the centre line wins; best of 3"]},
+  {type:"game",name:"King of the Ring",tagline:"Last fighter standing in the circle wins",time:"12 min",group:"6–12",intensity:"High",equipment:["Cones or tape to mark a 5m circle"],steps:["Mark a 5m circle on the mat","All fighters inside — no strikes, shoulder barges only","Goal: force opponents out of the circle","Last person inside wins; eliminated fighters coach from outside"]},
+  {type:"game",name:"Reaction Ball Tag",tagline:"Dodge the soft ball — last one tagged wins",time:"8 min",group:"8–20",intensity:"Medium",equipment:["Soft foam ball","Cones to define 10x10m play area"],steps:["One fighter is IT and holds the ball","Throw — not hit — to tag others below the shoulder","Tagged fighter joins as a second thrower","Last untagged person wins"]},
+  {type:"game",name:"Agility Ladder Race",tagline:"Sprint, shuffle, and lateral footwork relay",time:"10 min",group:"4–16",intensity:"High",equipment:["2 agility ladders side by side","Cones"],steps:["Lay two ladders flat side by side — 6m minimum","Head-to-head racing: 2-in pattern, lateral shuffle, high knees","First to complete 3 laps of the pattern wins the heat","Run round-robin brackets; top 2 fight for the crown"]},
+  {type:"game",name:"Colour Cone Scramble",tagline:"Sprint and react — claim your colour",time:"8 min",group:"6–14",intensity:"High",equipment:["Coloured cones (4 colours, 4–5 of each)","Whistle"],steps:["Scatter all cones across the mat","Fighters jog freely between cones","Coach shouts a colour — everyone sprints to touch that colour","Last to touch the correct colour does 10 squats; play 10 rounds"]},
+  {type:"game",name:"Muay Thai Trivia Relay",tagline:"Answer fast — run faster",time:"10 min",group:"6–20",intensity:"Medium",equipment:["Muay Thai trivia flashcards (pre-prepared)","Cones at 20m"],steps:["Two teams, line up at start cone","Coach shouts a question (e.g. 'What are the 8 limbs?')","First runner sprints 20m and calls back the answer","Wrong answer: 5 burpees before next teammate goes. First to 10 correct wins"]},
+  {type:"game",name:"Blindfold Balance Challenge",tagline:"Stay standing on one leg — no sight allowed",time:"8 min",group:"Any",intensity:"Low",equipment:["Blindfolds or buff gaiters (1 per fighter)"],steps:["Everyone blindfolded, stand on dominant leg in fighting stance","Hold 30 seconds — anyone who puts their foot down is out","Survivors switch to non-dominant leg for the next round","Last fighter balancing wins; coaches watch for peeking"]},
+  {type:"game",name:"Target Run",tagline:"Sprint and tag the correct numbered cone combo",time:"10 min",group:"6–16",intensity:"High",equipment:["Numbered cones 1–6","Whistle"],steps:["Scatter 6 numbered cones around the mat","Coach calls a two-number sequence (e.g. '3 then 5')","Fighters sprint to touch both cones in order","First to tag both correctly wins the round; 10 rounds, tally scores"]},
+  {type:"game",name:"Cone Capture",tagline:"Raid the enemy base — steal cones, guard yours",time:"12 min",group:"8–20",intensity:"High",equipment:["20 cones","2 hula hoops or taped circles as bases"],steps:["Two teams, each guarding a base hoop with 10 cones","Cross the centre line and steal one cone at a time","If tagged in enemy territory: return the cone and do 5 squats","Team with most cones after 5 minutes wins; play 2 rounds"]},
+  {type:"game",name:"Rope Skipping Battle",tagline:"Last one still jumping wins",time:"10 min",group:"Any",intensity:"High",equipment:["Jump ropes (1 per fighter)"],steps:["Everyone starts skipping simultaneously on the whistle","Trip or miss = sit out immediately","Coach can call 'double-unders only' at any point","Last fighter jumping is the champion; no second chances"]},
+  {type:"game",name:"Reaction Bell",tagline:"Freeze instantly — last to freeze is eliminated",time:"8 min",group:"Any",intensity:"Medium",equipment:["Bell or whistle"],steps:["Everyone moves freely — jogging, shuffling, shadowboxing","Bell rings = FREEZE instantly in whatever position you're in","Coach eliminates the last person to freeze each round","Last fighter remaining wins; 8 rounds minimum — speed up intervals"]},
+  {type:"game",name:"Four Corners",tagline:"Sprint to your safe corner before it fills up",time:"8 min",group:"10–20",intensity:"High",equipment:["4 large cones (N/S/E/W)","Whistle"],steps:["Mark 4 corners with large visible cones","Everyone walks in the centre; coach announces a corner","All sprint — only 3 per corner; 4th person in is out","Last fighter remaining wins; rounds get faster"]},
+  {type:"game",name:"Shield Push Battle",tagline:"Drive your partner back past the line",time:"10 min",group:"Pairs",intensity:"High",equipment:["Kick shields (1 per pair)"],steps:["One fighter holds the shield in a defensive frame","Other fighter pushes with open palms — no punching","Objective: push partner over the back line 5m behind them","Switch after each push or 30 seconds; best of 5 rounds"]},
+  {type:"game",name:"Last Pad Standing",tagline:"Protect your pad — steal others' pads to survive",time:"10 min",group:"6–14",intensity:"Medium",equipment:["Thai pads or focus mitts (1 per fighter)"],steps:["Everyone tucks one pad under their arm like a rugby ball","Goal: grab others' pads while protecting your own","Pad grabbed = eliminated; must hold with both hands","Last fighter with their pad intact wins; play 4 rounds"]},
+  {type:"game",name:"Thai Numbers Reaction",tagline:"Thai counting turned into a sprint reaction game",time:"8 min",group:"Any",intensity:"Medium",equipment:["Cones labelled 1–5 in Thai numerals","Whiteboard with Thai numbers for reference"],steps:["Scatter 5 cones labelled with Thai numbers (หนึ่ง–ห้า)","Coach calls a number in Thai","Fighters sprint and touch the correct cone","Wrong cone = 5 burpees. Fastest correct touch scores; 10 rounds"]},
+  // NEW TEAM & PAIR GAMES
+  {type:"game",name:"Pad Relay Race",tagline:"Sprint, strike, pass — fastest team wins",time:"10 min",group:"6–16",intensity:"High",equipment:["Thai pads (1 per team)","Cones"],steps:["Two teams line up behind a start line 10m from a cone","Fighter 1 sprints to the cone, throws 5 jabs on the pad held by coach, sprints back","Tags Fighter 2 who repeats — first team to complete all fighters wins","Losing team does 10 push-ups; run 3 heats total"]},
+  {type:"game",name:"King of the Ring",tagline:"Hold your ground — last one standing wins",time:"10 min",group:"6–14",intensity:"High",equipment:["Cones to mark a 6m circle"],steps:["All fighters start inside the circle in fighting stance","On GO — push opponents out of the circle using shoulder bumps only (no punching, kicking or grabbing)","Feet outside the circle = eliminated","Last fighter inside wins the round; run 4 rounds"]},
+  {type:"game",name:"Relay Combo Tag",tagline:"Complete the relay combo chain as a team — no breaks",time:"8 min",group:"4–12",intensity:"Medium",equipment:["Cones — 1 per team","Open mat 10m"],steps:["Teams of 4 in a line; Fighter 1 sprints to the cone and back","On return they throw a 3-hit combo on the waiting Fighter 2's gloves","Fighter 2 checks it off and sprints; repeat until all have gone","Team that finishes cleanest — no missed combos — wins; judged by coach"]},
+  {type:"game",name:"Tug of the Guard",tagline:"Clinch and drag your partner over the line",time:"8 min",group:"Pairs",intensity:"High",equipment:["Rope or belt — 1m long per pair","Cones for centre line"],steps:["Partners hold opposite ends of a rope in clinch grip — centre line between them","Goal: drag your partner so their feet cross the line","No punching, kicking — grip and footwork only","Best of 5 pulls per pair; switch opponents every 2 sets"]},
+  {type:"game",name:"Shadow Boxing Freeze Tag",tagline:"Keep shadow boxing — taggers freeze you mid-combo",time:"8 min",group:"8–16",intensity:"High",equipment:["None — open mat"],steps:["2 fighters are taggers; everyone else shadow boxes freely around the mat","Taggers touch anyone they can catch — tagged fighters freeze in their current shadow position","A free fighter ducks under a frozen fighter's arm to unfreeze them","Taggers win if all fighters frozen in 2 minutes; rotate taggers every round"]},
+  // DRILLS
+  {type:"drill",name:"Thai Pad Circuit",tagline:"Rotate through pad stations — maximum reps, minimum rest",time:"15 min",group:"4–12",intensity:"High",equipment:["Thai pads (2 pairs minimum)","Boxing gloves","Timer"],steps:["Set up 4 stations: jab-cross, body kick, teep, elbow","Hitter and holder pair up at each station","2 minutes per station, 30 seconds to rotate","Coach tracks total clean strikes — post score on whiteboard"]},
+  {type:"drill",name:"Slip and Counter Drill",tagline:"Sharpen defensive reactions — slip and always counter",time:"12 min",group:"2–16",intensity:"Medium",equipment:["Boxing gloves","Focus mitts (optional)"],steps:["Pairs face off — hitter throws a slow jab only","Defender slips outside and counters with cross-hook immediately","Switch roles every 90 seconds","Progress to jab-cross input after the first full round"]},
+  {type:"drill",name:"Heavy Bag Pyramid",tagline:"Build to peak power then descend — engine management",time:"15 min",group:"Any",intensity:"High",equipment:["Heavy bags","Gloves","Timer"],steps:["Round 1: 20% power — focus purely on technique","Round 2: 50% — add speed, maintain clean technique","Round 3: 80% — volume punching, push output","Round 4: 100% — max power, controlled breathing","Round 5: 50% — cool the engine, slow deliberate combinations"]},
+  {type:"drill",name:"Clinch Entry Race",tagline:"First to achieve double collar tie wins the round",time:"10 min",group:"2–16",intensity:"Medium",equipment:["Shin guards","Gloves"],steps:["Partners face off in orthodox stance","On the whistle: both attempt to enter clinch simultaneously","First to achieve clean double collar tie scores","Best of 5 exchanges; switch partners every 2 rounds"]},
+  {type:"drill",name:"Pad Feed Speed Drill",tagline:"React to visual cues — hitter responds instantly",time:"12 min",group:"Pairs",intensity:"High",equipment:["Thai pads","Gloves"],steps:["Left pad up = jab, right pad up = cross, both low = body kick","Hitter responds as fast as possible — holder randomises","Add verbal BODY call — hitter bends and throws body hook","3 minutes per pair, then switch; coach times reactions"]},
+  {type:"drill",name:"Wall Sit Combinations",tagline:"Punch under fatigue — legs burn, hands keep working",time:"10 min",group:"Any",intensity:"High",equipment:["Wall space","Shadow or focus mitts (optional)"],steps:["Wall sit position — thighs parallel to ground, back flat","Coach calls combinations: 1=jab, 2=cross, 3=hook, 4=uppercut","Throw combos while maintaining the wall sit throughout","3 rounds of 1 minute; rest 30 seconds between rounds"]},
+  {type:"drill",name:"10-Combination Ladder",tagline:"Build the combo one strike at a time — perfect recall",time:"10 min",group:"Any",intensity:"Medium",equipment:["Heavy bag or shadow","Gloves"],steps:["Start: single jab — 5 reps perfect form","Add cross: jab-cross — 5 reps","Add hook: jab-cross-hook — 5 reps","Continue adding: body kick, teep, elbow, knee — 5 reps at each length; finish by throwing the full combo 10 times"]},
+  {type:"drill",name:"Rhythm Bag Combo",tagline:"Punch to the beat — timing and flow over raw power",time:"10 min",group:"Any",intensity:"Medium",equipment:["Heavy bags","Gloves","Music 90–120 BPM"],steps:["Play music at 90–120 BPM — clear downbeat essential","Hit on every beat: jab on beat 1, cross beat 2","Add kicks on beats 3 and 4 — stay musical","2 minutes per round x 4 rounds; focus on rhythm, not power"]},
+  {type:"drill",name:"Defensive Footwork Drill",tagline:"Catch kicks and pivot — never stand still",time:"12 min",group:"Pairs",intensity:"Medium",equipment:["Shin guards","Gloves"],steps:["Partner throws slow low kick — defender checks and pivots 45°","On each pivot, throw a teep as counter before resetting","Progress: defender takes 3 consecutive checks before countering","Switch roles every 2 minutes; 3 rotations each"]},
+  {type:"drill",name:"Elbow Entry Circuit",tagline:"Set up and land elbows safely — the weapon of the clinch",time:"12 min",group:"Pairs",intensity:"Medium",equipment:["Elbow pads","Thai pads or head guard"],steps:["Partner holds pad at face height — fighter enters with jab-cross","On cross, step in and throw horizontal elbow to pad — controlled only","Progress: jab-cross-hook entry before the elbow","3 minutes per pair, switch; 100% technique, 60% power maximum"]},
+  // NEW PAIR & TEAM DRILLS
+  {type:"drill",name:"Partner Pad Relay",tagline:"Two pairs race to complete 10 clean combos — quality beats speed",time:"12 min",group:"4 per group",intensity:"High",equipment:["Thai pads — 1 set per pair"],steps:["Two pairs stand side by side; pad holder faces striker","On GO — each striker throws a 5-hit combo clean, then calls NEXT","Partner on the other pair must immediately start their combo","First pair to complete 10 total clean combos wins","Coach referees quality — a messy combo doesn't count, do it again"]},
+  {type:"drill",name:"Catch and Counter Relay",tagline:"Catch the kick, counter fast, rotate — keep the chain alive",time:"10 min",group:"4–8",intensity:"Medium",equipment:["Shin guards","Gloves"],steps:["Line of 4: Fighter A throws a rear leg kick at Fighter B","Fighter B catches the leg and immediately throws a jab-cross counter","Fighter B then throws a kick at Fighter C who catches and counters","Keep the relay moving — zero pause between catch and counter","If a catch is dropped the relay restarts from zero; 5 clean full rotations to win"]},
+  {type:"drill",name:"Wall Drill Pairs",tagline:"Feeder pins you to the wall — work your way out with frames and footwork",time:"10 min",group:"Pairs",intensity:"Medium",equipment:["Wall or padded surface","Gloves"],steps:["Feeder stands 1 step from a wall — striker starts with back to wall","Feeder slowly pressures forward; striker uses footwork and frames to escape without being pinned","Once escaped, striker throws a 3-hit combo and resets","3 minutes each role; coach counts successful escapes and clean combos"]},
+  {type:"drill",name:"Timed Pad Circuit",tagline:"Striker rotates 3 pad holders — keep your gas tank while quality holds",time:"12 min",group:"4–6",intensity:"High",equipment:["Thai pads (1 set per 2 people)","Timer","Cones"],steps:["3 pad holders stand in a triangle 3m apart","Striker at 80% power rotates to each holder — 5 combos per station","Each combo must start with a different weapon: jab, kick, knee, teep, elbow","20 seconds at each station, 10 seconds transition — 3 full laps","Swap striker after 2 laps; score total clean combos on a whiteboard"]},
+  {type:"drill",name:"Reaction Relay Pairs",tagline:"Pad holder calls the weapon — striker reacts and rotates",time:"10 min",group:"4–8",intensity:"Medium",equipment:["Thai pads","Focus mitts","Gloves"],steps:["2 pad holders stand 5m apart; striker starts between them","Pad holder calls: JAB, KICK, KNEE or TEEP — striker reacts and sprints to throw the weapon","After the strike, the other pad holder immediately calls a weapon","15 reactions total, then swap striker; fastest clean set wins the round"]}
+];
+
+function showComboPanel(btn, panelId) {
+  document.querySelectorAll('.combo-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.combo-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(panelId).classList.add('active');
+}
+
+const badgeCls = {warmup:'badge-warmup',cooldown:'badge-cooldown',game:'badge-game',drill:'badge-drill'};
+const typeLabel = {warmup:'Warm-up',cooldown:'Cool-down',game:'Game',drill:'Drill'};
+
+let currentFilter = 'all';
+let shownCount = 0;
+let lastIdx = -1;
+let actListFilter = 'all';
+
+// FILTER CHIPS
+document.getElementById('chips').addEventListener('click', function(e) {
+  const chip = e.target.closest('.chip');
+  if (!chip) return;
+  document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+  chip.classList.add('active');
+  currentFilter = chip.dataset.type;
+  lastIdx = -1;
+  document.getElementById('poolNum').textContent = (currentFilter === 'all' ? activities : activities.filter(a => a.type === currentFilter)).length;
+});
+
+// GENERATE
+document.getElementById('genBtn').addEventListener('click', generate);
+
+function generate() {
+  const pool = currentFilter === 'all' ? activities : activities.filter(a => a.type === currentFilter);
+  if (!pool.length) return;
+  let idx;
+  do { idx = Math.floor(Math.random() * pool.length); } while (pool.length > 1 && idx === lastIdx);
+  lastIdx = idx;
+  shownCount++;
+  renderCard(pool[idx]);
+  document.getElementById('counterStrip').style.display = 'flex';
+  document.getElementById('countNum').textContent = shownCount;
+}
+
+function renderCard(a) {
+  const gNum = activities.indexOf(a) + 1;
+  const L = i18n[currentLang];
+  const steps = a.steps.map((s,i) => `<div class="step-item"><div class="step-num">${i+1}</div><div class="step-text">${s}</div></div>`).join('');
+  const equip = a.equipment.map(e => `<span class="equip-tag">${e}</span>`).join('');
+  document.getElementById('cardArea').innerHTML = `
+    <div class="card">
+      <div class="card-top">
+        <span class="type-badge ${badgeCls[a.type]}">${tType(a.type)}</span>
+        <span class="card-num">#${String(gNum).padStart(2,'0')} / ${activities.length}</span>
+      </div>
+      <div class="card-body">
+        <div class="card-name">${a.name}</div>
+        <div class="card-tagline">${a.tagline}</div>
+        <div class="info-strip">
+          <div class="info-cell"><div class="info-label">${L.duration}</div><div class="info-value">${a.time}</div></div>
+          <div class="info-cell"><div class="info-label">${L.groupSize}</div><div class="info-value">${a.group}</div></div>
+          <div class="info-cell"><div class="info-label">${L.intensity}</div><div class="info-value">${a.intensity}</div></div>
+        </div>
+        <div class="section"><div class="section-title">${L.equipment}</div><div class="equip-list">${equip}</div></div>
+        <div class="section"><div class="section-title">${L.howTo}</div>${steps}</div>
+      </div>
+      <div class="card-footer"><button class="again-btn" onclick="generate()">${L.generateAnother}</button></div>
+    </div>`;
+}
+
+// MODALS
+function openModal(id) {
+  document.getElementById(id).classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(id) {
+  document.getElementById(id).classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('editModal').addEventListener('click', function(e) { if (e.target===this) closeModal('editModal'); });
+document.getElementById('glossaryModal').addEventListener('click', function(e) { if (e.target===this) closeModal('glossaryModal'); });
+document.getElementById('combosModal').addEventListener('click', function(e) { if (e.target===this) closeModal('combosModal'); });
+document.getElementById('createModal').addEventListener('click', function(e) { if (e.target===this) closeModal('createModal'); });
+document.getElementById('helpModal').addEventListener('click', function(e) { if (e.target===this) closeModal('helpModal'); });
+document.getElementById('activitiesModal').addEventListener('click', function(e) { if (e.target===this) closeActivitiesList(); });
+
+// ACTIVITIES LIST
+function closeActivitiesList() {
+  closeModal('activitiesModal');
+  document.getElementById('actDetailBody').style.display = 'none';
+  document.getElementById('actListBody').style.display = 'block';
+  document.getElementById('actFilterRow').style.display = 'flex';
+  document.getElementById('actModalTitle').textContent = 'All Activities';
+}
+
+function filterActList(btn, type) {
+  document.querySelectorAll('.act-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active');
+  actListFilter = type;
+  renderActList(type);
+}
+
+function renderActList(type) {
+  actListFilter = type;
+  const L = i18n[currentLang];
+  document.getElementById('actDetailBody').style.display = 'none';
+  document.getElementById('actListBody').style.display = 'block';
+  document.getElementById('actFilterRow').style.display = 'flex';
+  const pool = type === 'all' ? activities : activities.filter(a => a.type === type);
+  document.getElementById('actModalTitle').textContent = type === 'all' ? L.allActivities : (tType(type) + 's');
+  document.getElementById('actListBody').innerHTML = pool.map(a => {
+    const gNum = activities.indexOf(a) + 1;
+    return `<div class="act-item" onclick="showActDetail(${gNum-1})">
+      <span class="act-num">${String(gNum).padStart(2,'0')}</span>
+      <div class="act-info">
+        <div class="act-name">${a.name}</div>
+        <div class="act-meta">
+          <span class="act-badge ${badgeCls[a.type]}">${tType(a.type)}</span>
+          <span>${a.time}</span><span>·</span><span>${a.intensity}</span><span>·</span><span>${a.group}</span>
+        </div>
+      </div>
+      <span class="act-arrow">›</span>
+    </div>`;
+  }).join('');
+}
+
+function showActDetail(idx) {
+  const a = activities[idx];
+  const gNum = idx + 1;
+  const L = i18n[currentLang];
+  document.getElementById('actListBody').style.display = 'none';
+  document.getElementById('actFilterRow').style.display = 'none';
+  document.getElementById('actModalTitle').textContent = a.name;
+  const steps = a.steps.map((s,i) => `<div class="step-item"><div class="step-num">${i+1}</div><div class="step-text">${s}</div></div>`).join('');
+  const equip = a.equipment.map(e => `<span class="equip-tag">${e}</span>`).join('');
+  document.getElementById('actDetailBody').innerHTML = `
+    <div class="act-back" onclick="backToList()">${L.backList}</div>
+    <div style="padding:18px 18px 0">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+        <span class="type-badge ${badgeCls[a.type]}">${tType(a.type)}</span>
+        <span class="card-num">#${String(gNum).padStart(2,'0')} / ${activities.length}</span>
+      </div>
+      <div class="card-name" style="font-size:24px;margin-bottom:4px">${a.name}</div>
+      <div class="card-tagline">${a.tagline}</div>
+      <div class="info-strip">
+        <div class="info-cell"><div class="info-label">${L.duration}</div><div class="info-value">${a.time}</div></div>
+        <div class="info-cell"><div class="info-label">${L.groupSize}</div><div class="info-value">${a.group}</div></div>
+        <div class="info-cell"><div class="info-label">${L.intensity}</div><div class="info-value">${a.intensity}</div></div>
+      </div>
+      <div class="section" style="margin-top:16px"><div class="section-title">${L.equipment}</div><div class="equip-list">${equip}</div></div>
+      <div class="section"><div class="section-title">${L.howTo}</div>${steps}</div>
+    </div>
+    <div style="padding:14px 18px;border-top:.5px solid var(--dark3);text-align:center">
+      <button class="again-btn" onclick="backToList()">${L.backToList}</button>
+    </div>`;
+  document.getElementById('actDetailBody').style.display = 'block';
+}
+
+function backToList() {
+  document.getElementById('actDetailBody').style.display = 'none';
+  document.getElementById('actListBody').style.display = 'block';
+  document.getElementById('actFilterRow').style.display = 'flex';
+  document.getElementById('actModalTitle').textContent = actListFilter === 'all' ? 'All Activities' : typeLabel[actListFilter] + 's';
+}
+
+// ---- EDIT MODAL ----
+const STORAGE_KEY = 'burgeon_activities_v1';
+const defaultActivities = JSON.parse(JSON.stringify(activities)); // deep copy of originals
+
+// Load saved activities from localStorage on startup
+(function loadSaved() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      activities.length = 0;
+      parsed.forEach(a => activities.push(a));
+    }
+  } catch(e) {}
+})();
+
+function openEditModal() {
+  renderEditBody();
+  openModal('editModal');
+}
+
+const editSections = [
+  { key:'warmup',  label:'Warm-ups' },
+  { key:'cooldown',label:'Cool-downs' },
+  { key:'game',    label:'Games' },
+  { key:'drill',   label:'Drills' }
+];
+const openSections = { warmup:false, cooldown:false, game:false, drill:false };
+
+function renderEditBody() {
+  const body = document.getElementById('editBody');
+  body.innerHTML = `<div class="edit-note">Tap a category to expand. Edit names and taglines inline. Use + to add, × to delete. Save when done — changes persist in this browser.</div>` +
+    editSections.map(sec => {
+      const pool = activities.filter(a => a.type === sec.key);
+      const isOpen = openSections[sec.key];
+      return `
+        <div class="edit-section-wrap">
+          <div class="edit-section-hdr" onclick="toggleEditSection('${sec.key}')">
+            <span class="edit-section-hdr-title">${sec.label}</span>
+            <span style="display:flex;align-items:center;gap:10px">
+              <span class="edit-section-hdr-count">${pool.length} activities</span>
+              <span class="edit-chevron ${isOpen?'open':''}">▾</span>
+            </span>
+          </div>
+          <div id="edit-sec-${sec.key}" style="display:${isOpen?'block':'none'}">
+            <div class="edit-section-body" id="edit-items-${sec.key}">
+              ${pool.map((a, i) => renderEditRow(a, i, sec.key)).join('')}
+            </div>
+            <button class="edit-add-btn" onclick="addActivity('${sec.key}')">
+              <span class="edit-add-icon">+</span>
+              Add ${sec.label.replace(/s$/,'')}
+            </button>
+          </div>
+        </div>`;
+    }).join('');
+}
+
+function renderEditRow(a, i, type) {
+  const globalIdx = activities.indexOf(a);
+  return `<div class="edit-row" id="edit-row-${globalIdx}">
+    <span class="edit-num">${String(i+1).padStart(2,'0')}</span>
+    <div style="flex:1;display:flex;flex-direction:column;gap:5px">
+      <input class="edit-input" placeholder="Activity name" value="${escHtml(a.name)}"
+        oninput="activities[${globalIdx}].name=this.value">
+      <input class="edit-input" placeholder="Tagline / description" value="${escHtml(a.tagline)}"
+        oninput="activities[${globalIdx}].tagline=this.value">
+      <div style="display:flex;gap:5px;flex-wrap:wrap">
+        <input class="edit-input" style="flex:1;min-width:70px" placeholder="Duration" value="${escHtml(a.time)}"
+          oninput="activities[${globalIdx}].time=this.value">
+        <select class="edit-input" style="flex:1;min-width:80px" onchange="activities[${globalIdx}].intensity=this.value">
+          ${['Low','Medium','High'].map(v=>`<option value="${v}" ${a.intensity===v?'selected':''}>${v}</option>`).join('')}
+        </select>
+        <input class="edit-input" style="flex:1;min-width:70px" placeholder="Group size" value="${escHtml(a.group)}"
+          oninput="activities[${globalIdx}].group=this.value">
+      </div>
+    </div>
+    <button class="edit-del" onclick="deleteActivity(${globalIdx})" title="Delete">×</button>
+  </div>`;
+}
+
+function escHtml(str) {
+  return (str||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function toggleEditSection(key) {
+  openSections[key] = !openSections[key];
+  renderEditBody();
+}
+
+function deleteActivity(idx) {
+  if (!confirm(`Delete "${activities[idx].name}"?`)) return;
+  activities.splice(idx, 1);
+  renderEditBody();
+}
+
+function addActivity(type) {
+  activities.push({
+    type, name:'New Activity', tagline:'Enter a description',
+    time:'10 min', group:'Any', intensity:'Medium',
+    equipment:['None'], steps:['Step 1','Step 2','Step 3']
+  });
+  openSections[type] = true;
+  renderEditBody();
+  // scroll to bottom of that section
+  setTimeout(() => {
+    const sec = document.getElementById('edit-sec-'+type);
+    if (sec) sec.scrollIntoView({behavior:'smooth',block:'end'});
+  }, 100);
+}
+
+function saveEdits() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(activities));
+    closeModal('editModal');
+    // refresh counter
+    const pool = currentFilter === 'all' ? activities : activities.filter(a => a.type === currentFilter);
+    document.getElementById('poolNum').textContent = pool.length;
+    // update All Activities chip label
+    document.querySelector('.chip[data-type="all"]').textContent = `All ${activities.length}`;
+    showToast('Changes saved!');
+  } catch(e) {
+    alert('Could not save — storage may be full.');
+  }
+}
+
+function resetToDefaults() {
+  if (!confirm('Reset all activities to the original list? This cannot be undone.')) return;
+  activities.length = 0;
+  defaultActivities.forEach(a => activities.push(JSON.parse(JSON.stringify(a))));
+  try { localStorage.removeItem(STORAGE_KEY); } catch(e) {}
+  renderEditBody();
+  document.querySelector('.chip[data-type="all"]').textContent = `All ${activities.length}`;
+  showToast('Reset to defaults');
+}
+
+// ---- TOUR ----
+const tourSteps = [
+  {
+    selector: '.generate-btn',
+    title: 'Generate Activity',
+    desc: 'Tap this to instantly get a random activity — full instructions, equipment, and group details included. The category chips above let you filter by type first.',
+  },
+  {
+    selector: '.chips',
+    title: 'Category Filter',
+    desc: 'Choose Warm-up, Cool-down, Games, or Drills to narrow the pool before generating. The active chip glows red.',
+  },
+  {
+    selector: '.nav-btn:nth-child(1)',
+    title: '☰ All Activities',
+    desc: 'Browse all 65 activities in a list. Filter by type using the tabs at the top, then tap any activity to see the full detail.',
+  },
+  {
+    selector: '.nav-btn.create',
+    title: '✏️ Create Activity',
+    desc: 'Build your own custom activity. Fill in the type, name, steps, equipment — everything. Saved activities appear in the generator and lesson designer straight away.',
+  },
+  {
+    selector: '.nav-btn.lesson',
+    title: '📋 Lesson Designer',
+    desc: 'Plan a full session. Set the duration, browse activities by category in the accordion, expand any to read the details, then tap ＋ Add to Lesson. Drag slots to reorder. Print the plan when done.',
+  },
+  {
+    selector: '.nav-btn:nth-child(2)',
+    title: '⚡ Combos',
+    desc: 'A coaching reference of Muay Thai combinations sorted by weapon — punches, kicks, knees, elbows, teeps, and counters.',
+  },
+  {
+    selector: '.nav-btn.edit',
+    title: '⚙ Edit',
+    desc: 'Rename, modify, or delete any existing activity. Changes save in your browser. You can also add brand new activities here directly.',
+  },
+];
+
+let tourIdx = 0;
+
+function startTour() {
+  tourIdx = 0;
+  document.getElementById('tourOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+  // Build dots
+  const dots = document.getElementById('tourDots');
+  dots.innerHTML = tourSteps.map((_, i) => `<div class="tour-dot${i===0?' active':''}" id="td-${i}"></div>`).join('');
+  renderTourStep();
+}
+
+function endTour() {
+  document.getElementById('tourOverlay').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function tourStep(delta) {
+  const next = tourIdx + delta;
+  if (next >= tourSteps.length) { endTour(); return; }
+  if (next < 0) return;
+  tourIdx = next;
+  renderTourStep();
+}
+
+function renderTourStep() {
+  const step = tourSteps[tourIdx];
+  const total = tourSteps.length;
+
+  // Update text
+  document.getElementById('tourStepLabel').textContent = `Step ${tourIdx+1} of ${total}`;
+  document.getElementById('tourTitle').textContent = step.title;
+  document.getElementById('tourDesc').textContent = step.desc;
+
+  // Dots
+  document.querySelectorAll('.tour-dot').forEach((d, i) => d.classList.toggle('active', i===tourIdx));
+
+  // Prev/Next buttons
+  document.getElementById('tourPrev').style.visibility = tourIdx === 0 ? 'hidden' : 'visible';
+  document.getElementById('tourNext').textContent = tourIdx === total - 1 ? 'Finish ✓' : 'Next →';
+
+  // Find target element and highlight it
+  const target = document.querySelector(step.selector);
+  const hl = document.getElementById('tourHighlight');
+  const card = document.getElementById('tourCard');
+
+  if (target) {
+    target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    setTimeout(() => {
+      const r = target.getBoundingClientRect();
+      const pad = 6;
+      hl.style.cssText = `position:absolute;left:${r.left - pad}px;top:${r.top - pad}px;width:${r.width + pad*2}px;height:${r.height + pad*2}px;border-radius:4px;box-shadow:0 0 0 4px var(--gold),0 0 0 9999px rgba(0,0,0,.72);transition:all .35s cubic-bezier(.4,0,.2,1);pointer-events:none;z-index:1`;
+
+      // Position card: prefer below target, flip up if off-screen
+      const cardH = 220;
+      const margin = 14;
+      const vpH = window.innerHeight;
+      const vpW = window.innerWidth;
+      let top = r.bottom + margin;
+      if (top + cardH > vpH - 20) top = r.top - cardH - margin;
+      if (top < 10) top = 10;
+      let left = Math.max(10, Math.min(r.left, vpW - 310));
+      card.style.cssText = `position:absolute;top:${top}px;left:${left}px;background:var(--dark1);border:.5px solid var(--gold);border-radius:6px;padding:18px 20px;max-width:290px;min-width:230px;z-index:2;pointer-events:all;box-shadow:0 8px 32px rgba(0,0,0,.6)`;
+    }, 80);
+  }
+}
+
+function showToast(msg) {
+  let t = document.getElementById('toast');
+  if (!t) {
+    t = document.createElement('div');
+    t.id = 'toast';
+    t.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--dark2);border:.5px solid var(--dark4);color:var(--gold);font-family:\'Barlow Condensed\',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:10px 20px;border-radius:2px;z-index:999;opacity:0;transition:opacity .25s;white-space:nowrap';
+    document.body.appendChild(t);
+  }
+  t.textContent = msg;
+  t.style.opacity = '1';
+  clearTimeout(t._timer);
+  t._timer = setTimeout(() => { t.style.opacity = '0'; }, 2000);
+}
+
+// ---- LANGUAGE / i18n ----
+let currentLang = 'en';
+
+const i18n = {
+  en: {
+    filterLabel: 'Category',
+    all: '🥊 All 65', warmup: '🔥 Warm-up', cooldown: '❄️ Cool-down', game: '🎯 Games', drill: '⚔️ Drills',
+    generate: '🎲 Generate Activity',
+    allBtn: '☰ All',
+    emptyTitle: 'Ready to Train',
+    emptySub: 'Select a category and generate an activity',
+    shown: 'Shown', pool: 'Pool',
+    duration: 'Duration', groupSize: 'Group size', intensity: 'Intensity',
+    equipment: 'Equipment needed', howTo: 'How to run it',
+    generateAnother: '🎲 Generate another ↻',
+    hdrAll: '☰ All', hdrCombos: '⚡ Combos', hdrGlossary: '📖 Glossary', hdrEdit: '⚙ Edit',
+    actSubtitle: 'Activity Generator',
+    warmups: 'Warm-ups', cooldowns: 'Cool-downs', games: 'Games', drills: 'Drills',
+    allActivities: '🥊 All Activities',
+    backToList: '← Back to all activities',
+    saveChanges: 'Save Changes', resetAll: 'Reset All',
+    savedMsg: 'Changes saved!', resetMsg: 'Reset to defaults',
+    addActivity: 'Add',
+    editNote: 'Tap a category to expand. Edit names and taglines inline. Use + to add, × to delete. Save when done — changes persist in this browser.',
+    typeLabels: { warmup:'🔥 Warm-up', cooldown:'❄️ Cool-down', game:'🎯 Game', drill:'⚔️ Drill' },
+    Low:'Low', Medium:'Medium', High:'High',
+    close: 'Close ✕', backList: '← Back to list',
+  },
+  zh: {
+    filterLabel: '类别',
+    all: '🥊 全部 65', warmup: '🔥 热身', cooldown: '❄️ 放松', game: '🎯 游戏', drill: '⚔️ 训练',
+    generate: '🎲 生成活动',
+    allBtn: '☰ 全部',
+    emptyTitle: '准备训练',
+    emptySub: '选择类别并生成活动',
+    shown: '已显示', pool: '总数',
+    duration: '时长', groupSize: '人数', intensity: '强度',
+    equipment: '所需装备', howTo: '如何进行',
+    generateAnother: '🎲 再生成一个 ↻',
+    hdrAll: '☰ 全部', hdrCombos: '⚡ 组合', hdrGlossary: '📖 词汇表', hdrEdit: '⚙ 编辑',
+    actSubtitle: '活动生成器',
+    warmups: '热身', cooldowns: '放松', games: '游戏', drills: '训练',
+    allActivities: '🥊 所有活动',
+    backToList: '← 返回列表',
+    saveChanges: '保存更改', resetAll: '重置全部',
+    savedMsg: '已保存！', resetMsg: '已重置',
+    addActivity: '添加',
+    editNote: '点击类别展开。直接编辑名称和标语。用 + 添加，× 删除。完成后保存——更改将保存在此浏览器中。',
+    typeLabels: { warmup:'🔥 热身', cooldown:'❄️ 放松', game:'🎯 游戏', drill:'⚔️ 训练' },
+    Low:'低', Medium:'中', High:'高',
+    close: '关闭 ✕', backList: '← 返回列表',
+  },
+  th: {
+    filterLabel: 'หมวดหมู่',
+    all: '🥊 ทั้งหมด 65', warmup: '🔥 อบอุ่นร่างกาย', cooldown: '❄️ คูลดาวน์', game: '🎯 เกม', drill: '⚔️ ฝึกซ้อม',
+    generate: '🎲 สุ่มกิจกรรม',
+    allBtn: '☰ ทั้งหมด',
+    emptyTitle: 'พร้อมฝึกซ้อม',
+    emptySub: 'เลือกหมวดหมู่และสุ่มกิจกรรม',
+    shown: 'แสดงแล้ว', pool: 'ทั้งหมด',
+    duration: 'ระยะเวลา', groupSize: 'จำนวนคน', intensity: 'ความเข้มข้น',
+    equipment: 'อุปกรณ์ที่ต้องการ', howTo: 'วิธีดำเนินการ',
+    generateAnother: '🎲 สุ่มใหม่ ↻',
+    hdrAll: '☰ ทั้งหมด', hdrCombos: '⚡ คอมโบ', hdrGlossary: '📖 คำศัพท์', hdrEdit: '⚙ แก้ไข',
+    actSubtitle: 'สุ่มกิจกรรม',
+    warmups: 'อบอุ่นร่างกาย', cooldowns: 'คูลดาวน์', games: 'เกม', drills: 'ฝึกซ้อม',
+    allActivities: '🥊 กิจกรรมทั้งหมด',
+    backToList: '← กลับรายการ',
+    saveChanges: 'บันทึก', resetAll: 'รีเซ็ต',
+    savedMsg: 'บันทึกแล้ว!', resetMsg: 'รีเซ็ตแล้ว',
+    addActivity: 'เพิ่ม',
+    editNote: 'แตะหมวดหมู่เพื่อขยาย แก้ไขชื่อและคำอธิบายได้เลย ใช้ + เพิ่ม และ × ลบ บันทึกเมื่อเสร็จ',
+    typeLabels: { warmup:'🔥 อบอุ่นร่างกาย', cooldown:'❄️ คูลดาวน์', game:'🎯 เกม', drill:'⚔️ ฝึกซ้อม' },
+    Low:'ต่ำ', Medium:'กลาง', High:'สูง',
+    close: 'ปิด ✕', backList: '← กลับ',
+  }
+};
+
+function t(key) { return i18n[currentLang][key] || i18n.en[key] || key; }
+function tType(type) { return (i18n[currentLang].typeLabels||{})[type] || type; }
+
+function setLang(lang) {
+  currentLang = lang;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.querySelector(`.lang-btn[onclick="setLang('${lang}')"]`).classList.add('active');
+  applyLang();
+}
+
+function applyLang() {
+  const L = i18n[currentLang];
+
+  // Filter label
+  const fl = document.querySelector('.filter-label');
+  if (fl) fl.textContent = L.filterLabel;
+
+  // Chips
+  const chips = document.querySelectorAll('.chip');
+  chips.forEach(c => {
+    const type = c.dataset.type;
+    if (type === 'all') c.textContent = L.all;
+    else if (type === 'warmup') c.textContent = L.warmup;
+    else if (type === 'cooldown') c.textContent = L.cooldown;
+    else if (type === 'game') c.textContent = L.game;
+    else if (type === 'drill') c.textContent = L.drill;
+  });
+
+  // Generate button
+  const gb = document.getElementById('genBtn');
+  if (gb) gb.textContent = L.generate;
+
+  // All Activities button next to generate
+  const ab = document.querySelector('.all-btn');
+  if (ab) ab.textContent = L.allBtn;
+
+  // Nav bar buttons (All 65, Combos, Glossary — skip Lesson and Edit which stay fixed)
+  const navBtns = document.querySelectorAll('.nav-btn');
+  if (navBtns[0]) navBtns[0].textContent = L.hdrAll;
+  if (navBtns[1]) navBtns[1].textContent = L.hdrCombos;
+  if (navBtns[2]) navBtns[2].textContent = L.hdrGlossary;
+
+  // Empty state
+  const et = document.querySelector('.empty-title');
+  const es = document.querySelector('.empty-sub');
+  if (et) et.textContent = L.emptyTitle;
+  if (es) es.textContent = L.emptySub;
+
+  // Counter — update text nodes only, never recreate innerHTML (avoids duplicate IDs)
+  const counterStrip = document.getElementById('counterStrip');
+  if (counterStrip) {
+    const cChips = counterStrip.querySelectorAll('.count-chip');
+    if (cChips[0]) {
+      // First node is the text, second is the <span>
+      cChips[0].childNodes[0].nodeValue = L.shown + ': ';
+    }
+    if (cChips[2]) {
+      cChips[2].childNodes[0].nodeValue = L.pool + ': ';
+    }
+  }
+
+  // Re-render card if visible
+  if (document.querySelector('.card')) {
+    document.querySelectorAll('.info-label').forEach((el, i) => {
+      if (i % 3 === 0) el.textContent = L.duration;
+      else if (i % 3 === 1) el.textContent = L.groupSize;
+      else el.textContent = L.intensity;
+    });
+    document.querySelectorAll('.section-title').forEach(el => {
+      if (/Equipment|装备|อุปกรณ/.test(el.textContent)) el.textContent = L.equipment;
+      if (/How to|如何|วิธี/.test(el.textContent)) el.textContent = L.howTo;
+    });
+    const agBtn = document.querySelector('.card-footer .again-btn');
+    if (agBtn) agBtn.textContent = L.generateAnother;
+    document.querySelectorAll('.type-badge').forEach(b => {
+      const cls = [...b.classList].find(c => c.startsWith('badge-'));
+      if (cls) b.textContent = tType(cls.replace('badge-',''));
+    });
+  }
+}
+
+function openGlossary() { openModal('glossaryModal'); }
+
+// ---- CREATE ACTIVITY ----
+let createSelectedType = '';
+
+function openCreateModal() {
+  // Reset form
+  createSelectedType = '';
+  document.getElementById('createName').value = '';
+  document.getElementById('createTagline').value = '';
+  document.getElementById('createTime').value = '';
+  document.getElementById('createGroup').value = '';
+  document.getElementById('createIntensity').value = 'Medium';
+  document.getElementById('createError').className = 'create-error';
+  document.getElementById('createError').textContent = '';
+  // Reset type buttons
+  document.querySelectorAll('.create-type-btn').forEach(b => b.className = 'create-type-btn');
+  // Reset equipment to one blank row
+  document.getElementById('createEquipList').innerHTML = `
+    <div class="create-equip-row">
+      <input class="create-equip-input" type="text" placeholder="e.g. None — open mat space">
+      <button class="create-equip-del" onclick="removeCreateEquip(this)" title="Remove">×</button>
+    </div>`;
+  // Reset steps to one blank row
+  document.getElementById('createStepsList').innerHTML = `
+    <div class="create-step-row">
+      <div class="create-step-num">1</div>
+      <textarea class="create-step-input" rows="2" placeholder="Describe the first step…"></textarea>
+      <button class="create-step-del" onclick="removeCreateStep(this)" title="Remove">×</button>
+    </div>`;
+  openModal('createModal');
+}
+
+function selectCreateType(type) {
+  createSelectedType = type;
+  const typeClasses = { warmup:'sel-warmup', cooldown:'sel-cooldown', game:'sel-game', drill:'sel-drill' };
+  document.querySelectorAll('.create-type-btn').forEach(b => {
+    b.className = 'create-type-btn' + (b.dataset.type === type ? ' ' + typeClasses[type] : '');
+  });
+}
+
+function addCreateStep() {
+  const list = document.getElementById('createStepsList');
+  const num = list.children.length + 1;
+  const row = document.createElement('div');
+  row.className = 'create-step-row';
+  row.innerHTML = `
+    <div class="create-step-num">${num}</div>
+    <textarea class="create-step-input" rows="2" placeholder="Describe step ${num}…"></textarea>
+    <button class="create-step-del" onclick="removeCreateStep(this)" title="Remove">×</button>`;
+  list.appendChild(row);
+}
+
+function removeCreateStep(btn) {
+  const list = document.getElementById('createStepsList');
+  if (list.children.length <= 1) return; // keep at least one
+  btn.closest('.create-step-row').remove();
+  // Renumber
+  [...list.querySelectorAll('.create-step-num')].forEach((el, i) => el.textContent = i + 1);
+}
+
+function addCreateEquip() {
+  const list = document.getElementById('createEquipList');
+  const row = document.createElement('div');
+  row.className = 'create-equip-row';
+  row.innerHTML = `
+    <input class="create-equip-input" type="text" placeholder="e.g. Thai pads">
+    <button class="create-equip-del" onclick="removeCreateEquip(this)" title="Remove">×</button>`;
+  list.appendChild(row);
+  row.querySelector('input').focus();
+}
+
+function removeCreateEquip(btn) {
+  const list = document.getElementById('createEquipList');
+  if (list.children.length <= 1) return;
+  btn.closest('.create-equip-row').remove();
+}
+
+function showCreateError(msg) {
+  const el = document.getElementById('createError');
+  el.textContent = msg;
+  el.className = 'create-error show';
+  el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function saveCreatedActivity() {
+  // Validate
+  if (!createSelectedType) return showCreateError('Please select an activity type.');
+  const name = document.getElementById('createName').value.trim();
+  if (!name) return showCreateError('Please enter an activity name.');
+  const tagline = document.getElementById('createTagline').value.trim() || 'Custom activity';
+  const time = document.getElementById('createTime').value.trim() || '10 min';
+  const group = document.getElementById('createGroup').value.trim() || 'Any';
+  const intensity = document.getElementById('createIntensity').value;
+
+  // Collect equipment (skip blanks)
+  const equipment = [...document.querySelectorAll('.create-equip-input')]
+    .map(i => i.value.trim()).filter(Boolean);
+  if (equipment.length === 0) equipment.push('None');
+
+  // Collect steps (skip blanks, require at least 1)
+  const steps = [...document.querySelectorAll('.create-step-input')]
+    .map(t => t.value.trim()).filter(Boolean);
+  if (steps.length === 0) return showCreateError('Please add at least one step.');
+
+  // Build activity object
+  const newActivity = {
+    type: createSelectedType,
+    name,
+    tagline,
+    time,
+    group,
+    intensity,
+    equipment,
+    steps,
+    custom: true
+  };
+
+  // Add to activities array
+  activities.push(newActivity);
+
+  // Update pool number display
+  const poolEl = document.getElementById('poolNum');
+  if (poolEl) poolEl.textContent = activities.length;
+
+  // Update chips count label
+  document.querySelectorAll('.chip[data-type="all"]').forEach(c => {
+    c.textContent = c.textContent.replace(/\d+/, activities.length);
+  });
+
+  // Persist to localStorage
+  try {
+    const custom = activities.filter(a => a.custom);
+    localStorage.setItem('burgeon_custom_v1', JSON.stringify(custom));
+  } catch(e) {}
+
+  closeModal('createModal');
+  showToast(`"${name}" added!`);
+
+  // Re-render picker if lesson modal is open
+  const lm = document.getElementById('lessonModal');
+  if (lm && lm.classList.contains('open')) renderLessonPicker();
+}
+
+// Load custom activities from localStorage on startup
+(function loadCustomActivities() {
+  try {
+    const saved = localStorage.getItem('burgeon_custom_v1');
+    if (saved) {
+      const custom = JSON.parse(saved);
+      custom.forEach(a => { if (a.custom && a.name && a.type) activities.push(a); });
+    }
+  } catch(e) {}
+})();
+
+// ---- LESSON DESIGNER ----
+let lessonPlan = []; // [{actIdx, customTime}]
+let lessonPickFilter = 'all';
+let dragSrcIdx = null;
+
+function setDuration(mins) {
+  document.getElementById('lessonDuration').value = mins;
+  document.getElementById('lessonDurDisplay').textContent = mins >= 120 ? (mins/60)+'h' : mins;
+  document.querySelectorAll('.dur-preset').forEach(b => {
+    b.classList.toggle('active', parseInt(b.textContent) === mins ||
+      (b.textContent === '2 hrs' && mins === 120));
+  });
+  updateLessonBar();
+}
+
+function adjustDuration(delta) {
+  const el = document.getElementById('lessonDuration');
+  const cur = parseInt(el.value) || 60;
+  const next = Math.max(10, Math.min(240, cur + delta));
+  el.value = next;
+  document.getElementById('lessonDurDisplay').textContent = next >= 120 ? (next % 60 === 0 ? next/60+'h' : next) : next;
+  // Update preset highlights
+  document.querySelectorAll('.dur-preset').forEach(b => {
+    const v = b.textContent === '2 hrs' ? 120 : parseInt(b.textContent);
+    b.classList.toggle('active', v === next);
+  });
+  updateLessonBar();
+}
+
+function openLessonDesigner() {
+  openModal('lessonModal');
+  document.getElementById('lessonModal').addEventListener('click', function(e) { if (e.target===this) closeModal('lessonModal'); }, {once:true});
+  renderLessonSlots();
+  renderLessonPicker();
+  updateLessonBar();
+  cancelSaveLesson();
+  // Update saved count badge
+  const count = document.getElementById('savedLessonCount');
+  if (count) { const n = getSavedLessons().length; count.textContent = n + ' saved'; }
+}
+
+function parseMins(timeStr) {
+  const m = String(timeStr).match(/(\d+)/);
+  return m ? parseInt(m[1]) : 10;
+}
+
+function updateLessonBar() {
+  const durEl = document.getElementById('lessonDuration');
+  const fill   = document.getElementById('lessonFill');
+  const usedEl = document.getElementById('lessonUsed');
+  const leftEl = document.getElementById('lessonLeft');
+  if (!durEl || !fill || !usedEl || !leftEl) return;
+  const total = parseInt(durEl.value) || 60;
+  const used  = lessonPlan.reduce((s, item) => s + item.mins, 0);
+  const pct   = Math.min(100, Math.round(used / total * 100));
+  fill.style.width  = pct + '%';
+  fill.className    = 'lesson-time-fill ' + (pct > 100 ? 'over' : 'ok');
+  usedEl.textContent = used + ' min used';
+  leftEl.textContent = total + ' min total';
+}
+
+function renderLessonPicker() {
+  const container = document.getElementById('lessonAccordion');
+  if (!container) return;
+  const cats = [
+    { key:'warmup',  icon:'🔥', label:'Warm-up' },
+    { key:'cooldown',icon:'❄️', label:'Cool-down' },
+    { key:'game',    icon:'🎯', label:'Games' },
+    { key:'drill',   icon:'⚔️', label:'Drills' },
+  ];
+  container.innerHTML = cats.map(cat => {
+    const pool = activities.filter(a => a.type === cat.key);
+    const rows = pool.map((a, i) => {
+      const gIdx = activities.indexOf(a);
+      const steps = a.steps.map((s, si) =>
+        `<div class="lesson-act-step"><div class="lesson-act-step-num">${si+1}</div><div class="lesson-act-step-text">${s}</div></div>`
+      ).join('');
+      const equip = a.equipment.join(' · ');
+      return `
+        <div class="lesson-act-row">
+          <div class="lesson-act-summary" onclick="toggleLessonAct('lact-${gIdx}')">
+            <div class="lesson-act-info">
+              <div class="lesson-act-name">${a.name}</div>
+              <div class="lesson-act-tagline">${a.tagline}</div>
+            </div>
+            <span class="lesson-act-time">${a.time}</span>
+            <span class="lesson-act-chevron" id="lact-arr-${gIdx}">▾</span>
+          </div>
+          <div class="lesson-act-detail" id="lact-${gIdx}">
+            <div class="lesson-act-detail-row">
+              <span class="lesson-act-pill">⏱ ${a.time}</span>
+              <span class="lesson-act-pill">👥 ${a.group}</span>
+              <span class="lesson-act-pill">💪 ${a.intensity}</span>
+            </div>
+            <div class="lesson-act-equip">🎒 ${equip}</div>
+            <div class="lesson-act-steps">${steps}</div>
+            <button class="lesson-act-add-btn" onclick="addToLesson(${gIdx})">＋ Add to Lesson</button>
+          </div>
+        </div>`;
+    }).join('');
+    return `
+      <div class="lesson-cat-block">
+        <div class="lesson-cat-hdr" onclick="toggleLessonCat('lcat-${cat.key}')">
+          <span class="lesson-cat-icon">${cat.icon}</span>
+          <span class="lesson-cat-title">${cat.label}</span>
+          <span class="lesson-cat-count">${pool.length}</span>
+          <span class="lesson-cat-arrow" id="lcat-arr-${cat.key}">▾</span>
+        </div>
+        <div class="lesson-cat-body" id="lcat-${cat.key}">${rows}</div>
+      </div>`;
+  }).join('');
+}
+
+function toggleLessonCat(id) {
+  const body = document.getElementById(id);
+  const arr  = document.getElementById(id.replace('lcat-','lcat-arr-'));
+  if (!body) return;
+  const open = body.classList.toggle('open');
+  if (arr) arr.classList.toggle('open', open);
+}
+
+function toggleLessonAct(id) {
+  const detail = document.getElementById(id);
+  const arr    = document.getElementById(id.replace('lact-','lact-arr-'));
+  if (!detail) return;
+  const open = detail.classList.toggle('open');
+  if (arr) arr.classList.toggle('open', open);
+}
+
+function addToLesson(actIdx) {
+  const a = activities[actIdx];
+  lessonPlan.push({ actIdx, mins: parseMins(a.time), name: a.name, type: a.type, time: a.time });
+  renderLessonSlots();
+  updateLessonBar();
+}
+
+function removeFromLesson(slotIdx) {
+  lessonPlan.splice(slotIdx, 1);
+  renderLessonSlots();
+  updateLessonBar();
+}
+
+function updateSlotMins(slotIdx, val) {
+  const v = parseInt(val);
+  if (!isNaN(v) && v > 0) lessonPlan[slotIdx].mins = v;
+  updateLessonBar();
+}
+
+function renderLessonSlots() {
+  const container = document.getElementById('lessonSlots');
+  if (!container) return;
+
+  if (lessonPlan.length === 0) {
+    container.innerHTML = '<div class="lesson-empty" id="lessonEmpty">No activities added yet.<br>Pick from the list below ↓</div>';
+    return;
+  }
+
+  container.innerHTML = lessonPlan.map((item, i) => `
+    <div class="lesson-slot" draggable="true"
+      ondragstart="lessonDragStart(event,${i})"
+      ondragover="lessonDragOver(event,${i})"
+      ondrop="lessonDrop(event,${i})"
+      ondragend="lessonDragEnd()"
+      id="ls-${i}">
+      <div class="lesson-slot-top">
+        <span class="lesson-slot-drag">⋮⋮</span>
+        <div class="lesson-slot-info">
+          <div class="lesson-slot-name">${item.name}</div>
+          <div class="lesson-slot-meta">
+            <span class="act-badge ${badgeCls[item.type]}" style="font-size:10px;padding:2px 6px;">${tType(item.type)}</span>
+            <span>Group: ${activities[item.actIdx].group}</span>
+            <span>·</span>
+            <span>${activities[item.actIdx].intensity}</span>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px">
+          <input type="number" value="${item.mins}" min="1" max="120"
+            style="width:52px;background:var(--dark3);border:.5px solid var(--dark4);border-radius:2px;color:var(--gold);font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:600;padding:4px 6px;text-align:center;"
+            oninput="updateSlotMins(${i},this.value)" onchange="updateSlotMins(${i},this.value)">
+          <span style="font-size:11px;color:var(--gray)">min</span>
+        </div>
+        <button class="lesson-slot-del" onclick="removeFromLesson(${i})">×</button>
+      </div>
+    </div>`).join('');
+}
+
+// Drag-to-reorder
+function lessonDragStart(e, idx) {
+  dragSrcIdx = idx;
+  e.dataTransfer.effectAllowed = 'move';
+  setTimeout(() => { const el = document.getElementById('ls-'+idx); if(el) el.classList.add('dragging'); }, 0);
+}
+function lessonDragOver(e, idx) {
+  e.preventDefault();
+  e.dataTransfer.dropEffect = 'move';
+}
+function lessonDrop(e, idx) {
+  e.preventDefault();
+  if (dragSrcIdx === null || dragSrcIdx === idx) return;
+  const moved = lessonPlan.splice(dragSrcIdx, 1)[0];
+  lessonPlan.splice(idx, 0, moved);
+  dragSrcIdx = null;
+  renderLessonSlots();
+  updateLessonBar();
+}
+function lessonDragEnd() {
+  dragSrcIdx = null;
+  document.querySelectorAll('.lesson-slot').forEach(el => el.classList.remove('dragging'));
+}
+
+// ---- SAVED LESSONS ----
+const LESSONS_KEY = 'burgeon_lessons_v1';
+
+function getSavedLessons() {
+  try { return JSON.parse(localStorage.getItem(LESSONS_KEY)) || []; }
+  catch(e) { return []; }
+}
+
+function putSavedLessons(arr) {
+  try { localStorage.setItem(LESSONS_KEY, JSON.stringify(arr)); } catch(e) {}
+}
+
+function promptSaveLesson() {
+  if (lessonPlan.length === 0) { showToast('Add activities first'); return; }
+  const bar = document.getElementById('lessonNameBar');
+  bar.classList.add('show');
+  const inp = document.getElementById('lessonNameInput');
+  inp.value = '';
+  inp.focus();
+}
+
+function cancelSaveLesson() {
+  document.getElementById('lessonNameBar').classList.remove('show');
+}
+
+function confirmSaveLesson() {
+  const name = document.getElementById('lessonNameInput').value.trim();
+  if (!name) { document.getElementById('lessonNameInput').focus(); return; }
+  const total = parseInt(document.getElementById('lessonDuration').value) || 60;
+  const used  = lessonPlan.reduce((s, i) => s + i.mins, 0);
+  const entry = {
+    id: Date.now(),
+    name,
+    total,
+    used,
+    created: new Date().toLocaleDateString(),
+    plan: JSON.parse(JSON.stringify(lessonPlan))
+  };
+  const all = getSavedLessons();
+  all.unshift(entry);
+  putSavedLessons(all);
+  cancelSaveLesson();
+  renderSavedLessons();
+  showToast(`"${name}" saved!`);
+}
+
+function deleteSavedLesson(id) {
+  const all = getSavedLessons().filter(l => l.id !== id);
+  putSavedLessons(all);
+  renderSavedLessons();
+  showToast('Lesson deleted');
+}
+
+function loadSavedLesson(id) {
+  const lesson = getSavedLessons().find(l => l.id === id);
+  if (!lesson) return;
+  if (lessonPlan.length > 0 && !confirm('Replace current plan with "' + lesson.name + '"?')) return;
+  lessonPlan = JSON.parse(JSON.stringify(lesson.plan));
+  // Restore duration
+  const durEl = document.getElementById('lessonDuration');
+  const dispEl = document.getElementById('lessonDurDisplay');
+  if (durEl) durEl.value = lesson.total;
+  if (dispEl) dispEl.textContent = lesson.total >= 120 ? lesson.total/60+'h' : lesson.total;
+  // Sync preset buttons
+  document.querySelectorAll('.dur-preset').forEach(b => {
+    const v = b.textContent === '2 hrs' ? 120 : parseInt(b.textContent);
+    b.classList.toggle('active', v === lesson.total);
+  });
+  renderLessonSlots();
+  updateLessonBar();
+  // Collapse saved list
+  document.getElementById('savedLessonList').classList.remove('open');
+  document.getElementById('savedListArrow').classList.remove('open');
+  showToast(`"${lesson.name}" loaded`);
+}
+
+function toggleSavedList() {
+  const list  = document.getElementById('savedLessonList');
+  const arrow = document.getElementById('savedListArrow');
+  const open  = list.classList.toggle('open');
+  arrow.classList.toggle('open', open);
+  if (open) renderSavedLessons();
+}
+
+function renderSavedLessons() {
+  const all   = getSavedLessons();
+  const count = document.getElementById('savedLessonCount');
+  if (count) count.textContent = all.length + (all.length === 1 ? ' saved' : ' saved');
+
+  const list = document.getElementById('savedLessonList');
+  if (!list) return;
+  if (all.length === 0) {
+    list.innerHTML = '<div class="lesson-saved-empty">No saved lessons yet</div>';
+    return;
+  }
+  list.innerHTML = all.map(l => `
+    <div class="lesson-saved-item">
+      <div class="lesson-saved-info" onclick="loadSavedLesson(${l.id})">
+        <div class="lesson-saved-name">${l.name}</div>
+        <div class="lesson-saved-meta">${l.plan.length} activities · ${l.used} min used of ${l.total} · ${l.created}</div>
+      </div>
+      <button class="lesson-saved-load" onclick="loadSavedLesson(${l.id})">Load</button>
+      <button class="lesson-saved-del" onclick="deleteSavedLesson(${l.id})" title="Delete">×</button>
+    </div>`).join('');
+}
+
+function clearLesson() {
+  if (lessonPlan.length === 0) return;
+  if (!confirm('Clear the entire lesson plan?')) return;
+  lessonPlan = [];
+  renderLessonSlots();
+  updateLessonBar();
+}
+
+function printLesson() {
+  if (lessonPlan.length === 0) { alert('Add some activities first.'); return; }
+  const total = parseInt(document.getElementById('lessonDuration').value) || 60;
+  const used = lessonPlan.reduce((s, i) => s + i.mins, 0);
+
+  let html = `<!DOCTYPE html><html><head><meta charset="UTF-8">
+  <title>Burgeon Lesson Plan</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:700px;margin:40px auto;padding:20px;color:#111}
+    h1{font-size:24px;letter-spacing:2px;text-transform:uppercase;border-bottom:2px solid #c0392b;padding-bottom:8px;color:#c0392b}
+    .meta{color:#666;font-size:13px;margin-bottom:24px}
+    .slot{border:1px solid #ddd;border-radius:6px;padding:14px 16px;margin-bottom:12px;display:flex;align-items:flex-start;gap:16px}
+    .slot-num{background:#c0392b;color:#fff;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex-shrink:0;margin-top:2px}
+    .slot-name{font-size:17px;font-weight:700;margin-bottom:4px}
+    .slot-meta{font-size:12px;color:#888;margin-bottom:6px}
+    .slot-steps{padding-left:18px;font-size:13px;color:#444;line-height:1.6}
+    .slot-time{font-size:18px;font-weight:700;color:#c9b99a;white-space:nowrap;margin-left:auto;flex-shrink:0}
+    .footer{margin-top:24px;font-size:12px;color:#aaa;border-top:1px solid #eee;padding-top:12px}
+    @media print{body{margin:16px}}
+  </style></head><body>
+  <h1>🥊 Burgeon Muay Thai — Lesson Plan</h1>
+  <div class="meta">Session: ${total} min &nbsp;|&nbsp; Activities: ${lessonPlan.length} &nbsp;|&nbsp; Time used: ${used} min &nbsp;|&nbsp; ${new Date().toLocaleDateString()}</div>`;
+
+  let cumTime = 0;
+  lessonPlan.forEach((item, i) => {
+    const a = activities[item.actIdx];
+    const equip = a.equipment.join(', ');
+    html += `<div class="slot">
+      <div class="slot-num">${i+1}</div>
+      <div style="flex:1">
+        <div class="slot-name">${a.name}</div>
+        <div class="slot-meta">${tType(a.type).toUpperCase()} &nbsp;·&nbsp; Group: ${a.group} &nbsp;·&nbsp; ${a.intensity} intensity &nbsp;·&nbsp; Equipment: ${equip}</div>
+        <ol class="slot-steps">${a.steps.map(s=>`<li>${s}</li>`).join('')}</ol>
+      </div>
+      <div class="slot-time">${item.mins} min<br><span style="font-size:11px;color:#aaa;font-weight:400">${cumTime > 0 ? '@'+cumTime+'min' : 'start'}</span></div>
+    </div>`;
+    cumTime += item.mins;
+  });
+
+  html += `<div class="footer">Generated by Burgeon Muay Thai Activity Generator · 魔易泰泰拳</div>
+
+</body></html>`;
+
+  const w = window.open('', '_blank');
+  if (w) { w.document.write(html); w.document.close(); setTimeout(() => w.print(), 400); }
+}
+</script>
+
+
+<script>
+(function(){
+  var m={name:"Burgeon Muay Thai",short_name:"Burgeon MT",
+    description:"Activity generator and lesson designer for Muay Thai coaches",
+    start_url:"./",display:"standalone",background_color:"#080808",theme_color:"#c0392b",
+    icons:[
+      {src:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAJpUlEQVR4nO2dbXNV1RXH9z7nPiWUSggJBIpII6BQtIxip1Vop5Q2o9UydbSdqa981el36TfoB+iMMx1mrKhYGaloNa0lYQphmoZHo5gmJCHP955zdl9c55oxoUn22g9rn/P/vc4+d921f1lr7/N0Za1WEwDoEvkOAIQNBAIkIBAgAYEACQgESEAgQAICARIQCJCAQIAEBAIkIBAgAYEACQgESEAgQAICARIQCJCAQIAEBAIkSr4D4MJbR3o3OqTv4oiNSMJCFvCeaA1X1k/RrCqKQFaluR9FkCnnAnnxZiU5NimfAjHxZiX5MylXArH1ZiW5MSknAgWkznJyoFHYAgXqzUrCNSlUgXKjznJC1Cg8gXKpznLC0iiwSxm5t0eE9h2DqUBhpdUIQZSiAAQqoDrLYa4R9xZWcHsE+wywFoh57pzBOQ9MWxjnlHmEYTvjWIFgz/1gmBl2AjHMESu45YdRC+OWGuYwaWdcKhDs2ShMMsZCICa5CA4OefMvEIcshIv37HkWyPv3zwF+c+hTINhjCo+Z9CYQ7DGLr3z6EQj22MBLVj0IBHvs4T63rgWCPbZxnGH/23gQNE4FQvlxg8s8uxMI9rjEWbYdCQR73OMm51gDARIuBEL58YWDzFsXCPb4xXb+7QoEezhgdRawBgIkLAqE8sMHe3ORh7e0xo89Uvnlz6wcWgmRpSLNVJqJJBGLS2pxSS0sqpk5NT2j7s2oialsbEIs1a18egjYEign5UcKEccijqUQQlTF5k1ytb9SUzPZ6J3s5mh6/bb67123Ia6Xt4702rgP38pTGY7tsViBNo6amEqvDCeDQ2p80ncsq2DcoTy0MFbIzi2lY0dLzxxNh68nF/6R3frMd0R2Mb+IzknzIiJFvH9v9dWXKi89K7/5Dd/RfIXx2cE23i7xoX3V3/4m6n3QdyC2MCwQys9KZHut+sqp+Mgh34F8idk5QgVygpSVF07Ehw/4jsM8EMgVUlZe+Ins2uo7DsOYFAj9aw3KpcqLfUKuei7JKQZnChXIKdGOrvjxR31HYRJjAqH8rJPy8aPCfw0yNl+oQK6RW7dEe3b5jsIYRT8TXT/9Tjpw5f/9RRTJWlW016Kd26M9u0qHD4hKmfih8aH92Y1R4kGYYKYC5bl/ZZmaX1Djk+mlq43X3134/R+SjweEIh0y3rvbUHAkjMwaWtgGWao33jxfP32Wcgy5rUO2c3mzIBEIpEM6OJR8+E/KEWRnh6lg/GJAoDz3r/uTvN+vFpe0h8uOBwwGow197lCBNFELS9nwDe3hsg0trPBkNwk7KfJWjglUgYrZv5qomTn9wTGXf13iDHL5GiFCWQPl5j58CKSPrFa0x6pFCFR45OZN2mPV9D2DkXiEJFCRF0BCCMolLfX5mMFIiFDmERVIl2ol2veQ3lA1MakWCOsnTkAgTcpPP6F9Lie9PGw2GI9AIB3igw+Xjh3VHp5cumowGL8U/XaODVMpl48/VXr6Ce07U9MrwzwfWtUDAq1FJGW1Ktrbop6u6KFvxd/ZL2tV/aOlaeMvH5gLzj9FF6hy6qQ4ddLZxzXefl/dnXb2cQ7QXwMVfA+vQTpwJekf9B3F6mjPZtErkDOST/7VeOOc7yjMA4Hsk6SNcx8Sb0BjCwSySzZyq37mPTWRn23X14BAtsg+H2u8/m72GaNLFjbAiURbRD3d5edPlL73uGwjbPvZgwpkkainO+rpLv3o+8n5j5L+SyLLfEdkHlQg68i2arnvh7XfvRLt2OY7FvNAIEfIbR3VV1+OD3zbdyCGgUAOqZQrv/55/N2DvuMwCQRyi5SV53+cp5crQCDnxHHlV8/JBzb7jsMMRd+Frf12DiFEKZa1qqhVo20d0c7t0d7d0e4eyofK9rbyT4/VXztDOQgTii7QukhSNTsvZufT8cn06jUh/hZ1d5aeeTJ+7BHtQ8aH9kX9u0iPJvIALUyHbGyi/qe363/8s6g3tA9SPvEDgyH5AgLpk14dqb92Rvv0YPTgTtm5xWhEHoBAJNLhG8lHA9rDS+Fv6fUFsvHbQSGSXPi79nPK8aMPmw1GG+3ZRAWiouYX05GbemNlZ4cgPB/NAQhkgOzabc2RUkQ93UZjcQ0EMkBG+JXCaHvYV1ghkAHU/IL22NDftgmBTEA4GyQoT5kxAAIZgPKoIekxRQaQBMJO/ksob8ykvbPcCJR5RAUyAOVWQ9UgtD8GQCADRJSfLqCsnxgAgajIzZvi3j3aw9VU2O+6owqEZVDp+FOiFGsPz+5OmYtFB+IMogKRiA/uKz15mHIE9cW4qWC8gBvK9IkPH6j84iTlN1DV+KSanTcYknsMVKACdrFoR1fl5ecqL/ZRmpcQIr12y1RIetDnDhVoHZRiWa2KWjXq2hrt7I5690S7ths5cDoY/MsSiy6Q4zeULScbm8hG73j5aIOYWUQXsIvRSd772G8ARmYNuzA/ZJ/eSYfy8LZoCOSDRlI/fZbDVTA6xgRCF1s/9TfOeX9VtKn5QgVyTeOdC+nAkO8ojGFSIBShNchU483zyQef+I7D5EwVfRvvDDUzVz99NhvxfObQOBDIPkolFy8nZy+QfiKTK4YF6rs4gjfYf0Wm0sv/bvy1XxEe2zCO2ZUGKpAV1PhkMjiUDg6pe7O+Y7GLeYEKW4TUvdls9Ivs+u30PzfY/qKK8Y0OKtC6STORpirLRL2h5hfFwoKaW1DTM2pyOpucVnfG1VzYN2boIWs1Kw+2FbMIMcfGeRZbJxJxTogblmYEZ6IBCYsCoQjxwd5coAIBEnYFQhHigNVZsF6B4JBfbOffRQuDQ75wkHmsgQAJRwKhCLnHTc7dVSA45BJn2XbawuCQG1zmGWsgQMK1QChCtnGcYQ8VCA7Zw31u/bQwOGQDL1n1tgaCQ2bxlU+fi2g4ZAqPmfS8C4NDdPzm0P82Hg5R8J49/wIJBlkIFA55YyGQ4JGLsGCSMVtPZWiDxznWhIk6TbhUoBasssMQbvlhJ5DglyM+MMwMuxa2HLSzFgzVacKxArVgmzXHcM4Da4EE79y5gXkGWLew5RSwnTFXp0kwAjUpiEZBqNOEewv7GgFlVpuwvmNgFahFLktRWOo0CVWgJrnRKER1moQtUItATQrXmxY5EahJQBrlQJ0muRKoBVuTcuNNi3wK1IKJSfnzpkXOBWrhxaQce9OiKAItx6pMRZBmOUUUaFU0rCqaK6sCgQCJwC5lAG5AIEACAgESEAiQgECABAQCJCAQIAGBAAkIBEhAIEACAgESEAiQgECABAQCJCAQIAGBAAkIBEj8D9PK3xSpFU7iAAAAAElFTkSuQmCC",sizes:"192x192",type:"image/png",purpose:"any maskable"},
+      {src:"data:image/png;base64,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",sizes:"512x512",type:"image/png",purpose:"any maskable"}
+    ]};
+  try{var blob=new Blob([JSON.stringify(m)],{type:'application/json'});
+    document.getElementById('pwaManifest').href=URL.createObjectURL(blob);}catch(e){}
+})();
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){
+    var sw="const CACHE='bmt-v1';self.addEventListener('install',function(e){self.skipWaiting();});self.addEventListener('activate',function(e){self.clients.claim();});self.addEventListener('fetch',function(e){e.respondWith(caches.match(e.request).then(function(c){if(c)return c;return fetch(e.request).then(function(r){if(r&&r.status===200){var rc=r.clone();caches.open('bmt-v1').then(function(ca){ca.put(e.request,rc);})}return r;}).catch(function(){return caches.match(e.request);})}));})";
+    try{var b=new Blob([sw],{type:'application/javascript'});navigator.serviceWorker.register(URL.createObjectURL(b),{scope:'./'});}catch(e){}
+  });
+}
+var _dp=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();_dp=e;setTimeout(function(){if(_dp)_showBanner();},4000);});
+window.addEventListener('appinstalled',function(){_dp=null;var b=document.getElementById('_ib');if(b)b.remove();});
+function _showBanner(){
+  if(document.getElementById('_ib'))return;
+  var d=document.createElement('div');d.id='_ib';
+  d.style.cssText='position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:640px;background:#1e1e1e;border-top:1px solid #c9b99a;padding:14px 18px;display:flex;align-items:center;gap:12px;z-index:9999;box-shadow:0 -4px 20px rgba(0,0,0,.5)';
+  var info=document.createElement('div');info.style.flex='1';
+  info.innerHTML='<div style="font-size:15px;font-family:Barlow Condensed,sans-serif;color:#f5f0ea;letter-spacing:1px;margin-bottom:2px">Install Burgeon MT</div><div style="font-size:12px;color:#888">Add to home screen for offline access</div>';
+  var btn=document.createElement('button');btn.textContent='Install';
+  btn.style.cssText='padding:10px 18px;background:#c0392b;border:none;border-radius:3px;color:#fff;font-size:14px;letter-spacing:2px;cursor:pointer;white-space:nowrap';
+  btn.onclick=function(){if(!_dp)return;_dp.prompt();_dp.userChoice.then(function(){_dp=null;});d.remove();};
+  var x=document.createElement('button');x.textContent='\u2715';
+  x.style.cssText='background:transparent;border:none;color:#555;font-size:22px;cursor:pointer;padding:0 4px;line-height:1';
+  x.onclick=function(){d.remove();};
+  d.appendChild(info);d.appendChild(btn);d.appendChild(x);document.body.appendChild(d);
+}
+</script>
+</body>
+</html>
